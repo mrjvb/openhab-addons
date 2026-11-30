@@ -145,6 +145,7 @@
     <module>org.openhab.binding.dsmr</module>
     <module>org.openhab.binding.dwdpollenflug</module>
     <module>org.openhab.binding.dwdunwetter</module>
+    <module>org.openhab.binding.dyson</module>
     <module>org.openhab.binding.easee</module>
     <module>org.openhab.binding.echonetlite</module>
     <module>org.openhab.binding.ecobee</module>
@@ -361,6 +362,7 @@
     <module>org.openhab.binding.onewiregpio</module>
     <module>org.openhab.binding.onewire</module>
     <module>org.openhab.binding.onkyo</module>
+    <module>org.openhab.binding.onlycat</module>
     <module>org.openhab.binding.opengarage</module>
     <module>org.openhab.binding.opensprinkler</module>
     <module>org.openhab.binding.openthermgateway</module>
@@ -389,6 +391,7 @@
     <module>org.openhab.binding.plivo</module>
     <module>org.openhab.binding.plugwise</module>
     <module>org.openhab.binding.plugwiseha</module>
+    <module>org.openhab.binding.porscheconnect</module>
     <module>org.openhab.binding.powermax</module>
     <module>org.openhab.binding.proteusecometer</module>
     <module>org.openhab.binding.prowl</module>
