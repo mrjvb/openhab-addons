@@ -273,7 +273,7 @@ This will change the communication method and the Mi IO binding can communicate 
 
 # Mi IO Devices
 
-Currently the miio binding supports more than 710 different models.
+Currently the miio binding supports more than 720 different models.
 
 | Device                             | ThingType        | Device Model           | Supported    | Remark     |
 |------------------------------------|------------------|------------------------|--------------|------------|
@@ -452,9 +452,9 @@ Currently the miio binding supports more than 710 different models.
 | Aqara Door Lock S2                 | miio:lumi        | [lumi.lock.acn02](#lumi-lock-acn02) | Experimental | Needs to have the Xiaomi gateway configured in the binding as bridge.<br />Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Aqara Door lock S2 Pro             | miio:lumi        | [lumi.lock.acn03](#lumi-lock-acn03) | Experimental | Needs to have the Xiaomi gateway configured in the binding as bridge.<br />Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Mi Smart Plug (Zigbee)             | miio:lumi        | [lumi.plug.mmeu01](#lumi-plug-mmeu01) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge. |
-| Mi Window and Door Sensor          | miio:lumi        | [lumi.sensor_magnet.v2](#lumi-sensor_magnet-v2) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge. Note: Won't display the current status. Log only' |
-| Aqara Motion Sensor                | miio:lumi        | [lumi.sensor_motion.aq2](#lumi-sensor_motion-aq2) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge.Note: Won't display the current status, nor trigger events. Log only |
-| Mi Motion Sensor                   | miio:lumi        | [lumi.sensor_motion.v2](#lumi-sensor_motion-v2) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge.Note: Won't display the current status, nor trigger events. Log only |
+| Mi Window and Door Sensor          | miio:lumi        | [lumi.sensor_magnet.v2](#lumi-sensor_magnet-v2) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge. Note: Won't display the current status. Log only. |
+| Aqara Motion Sensor                | miio:lumi        | [lumi.sensor_motion.aq2](#lumi-sensor_motion-aq2) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge. Note: Won't display the current status, nor trigger events. Log only. |
+| Mi Motion Sensor                   | miio:lumi        | [lumi.sensor_motion.v2](#lumi-sensor_motion-v2) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge. Note: Won't display the current status, nor trigger events. Log only. |
 | Mi Temperature and Humidity Sensor | miio:lumi        | [lumi.sensor_ht.v1](#lumi-sensor_ht-v1) | Experimental | Needs to have the Xiaomi gateway configured in the binding as bridge.<br />Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Water Leak Sensor                  | miio:lumi        | [lumi.sensor_wleak.aq1](#lumi-sensor_wleak-aq1) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge. |
 | Aqara Temperature and Humidity Sensor | miio:lumi        | [lumi.weather.v1](#lumi-weather-v1) | Yes          | Needs to have the Xiaomi gateway configured in the binding as bridge. |
@@ -814,6 +814,16 @@ Currently the miio binding supports more than 710 different models.
 | Xiaomi Smart Electric Hot Water Dispenser 5L | miio:basic       | [xiaomi.kettle.mek02](#xiaomi-kettle-mek02) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Xiaomi Smart Kettle 2 Pro          | miio:basic       | [xiaomi.kettle.v20](#xiaomi-kettle-v20) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Xiaomi Smart Kettle 2 Pro          | miio:basic       | [xiaomi.kettle.v21](#xiaomi-kettle-v21) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Xiaomi Smart LED Bulb (White and Color) | miio:basic       | [xiaomi.light.bulb](#xiaomi-light-bulb) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Xiaomi Smart LED Bulb (White and Color) | miio:basic       | [xiaomi.light.bulbtw](#xiaomi-light-bulbtw) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Mijia Ceiling Light D20            | miio:basic       | [xiaomi.light.ceil01](#xiaomi-light-ceil01) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Mijia Ceiling Light D30            | miio:basic       | [xiaomi.light.ceil02](#xiaomi-light-ceil02) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Mijia Ceiling Light D40            | miio:basic       | [xiaomi.light.ceil03](#xiaomi-light-ceil03) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Xiaomi Smart Ceiling Light D20     | miio:basic       | [xiaomi.light.d20](#xiaomi-light-d20) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Xiaomi Smart Ceiling Light D30     | miio:basic       | [xiaomi.light.d30](#xiaomi-light-d30) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Xiaomi Smart Ceiling Light D40     | miio:basic       | [xiaomi.light.d40](#xiaomi-light-d40) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Mijia LED Desk Lamp 2              | miio:basic       | [xiaomi.light.lamp31](#xiaomi-light-lamp31) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
+| Xiaomi LED Desk Lamp 2             | miio:basic       | [xiaomi.light.lamp32](#xiaomi-light-lamp32) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Mijia Smart Pet Fountain 2         | miio:basic       | [xiaomi.pet_waterer.70m2](#xiaomi-pet_waterer-70m2) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Xiaomi Smart Pet Fountain 2        | miio:basic       | [xiaomi.pet_waterer.iv02](#xiaomi-pet_waterer-iv02) | Experimental | Experimental support. Please report back if all channels are functional. Preferably share the debug log of property refresh and command responses |
 | Mi Wi-Fi Repeater 2                | miio:unsupported | xiaomi.repeater.v2     | No           |            |
@@ -1690,7 +1700,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | On                         | Switch               | Power                                    |            |
 | FanLevel                   | Number               | Fan Level                                | Value mapping `["1"="Level 1","2"="Level 2","3"="Level 3"]` |
-| Mode                       | Number               | Mode                                     | Value mapping `["0"="Standard","1"="Sleep"]` |
+| Mode                       | Number               | Fan Mode                                 | Value mapping `["0"="Standard","1"="Sleep"]` |
 | HorizontalSwing            | Switch               | Oscillation                              |            |
 | OffDelayTime               | Number:Time          | Power-Off Timer                          |            |
 | Alarm                      | Switch               | Notification Sound                       |            |
@@ -1718,7 +1728,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | On                         | Switch               | Power                                    |            |
 | FanLevel                   | Number               | Fan Level                                | Value mapping `["1"="Level 1","2"="Level 2","3"="Level 3"]` |
-| Mode                       | Number               | Mode                                     | Value mapping `["0"="Standard","1"="Sleep"]` |
+| Mode                       | Number               | Fan Mode                                 | Value mapping `["0"="Standard","1"="Sleep"]` |
 | HorizontalSwing            | Switch               | Oscillation                              |            |
 | OffDelayTime               | Number:Time          | Power-Off Timer                          |            |
 | Alarm                      | Switch               | Notification Sound                       |            |
@@ -1732,7 +1742,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | On                         | Switch               | Power                                    |            |
 | SpeedLevel                 | Dimmer               | Fan Speed                                |            |
 | FanLevel                   | Number               | Fan Level                                | Value mapping `["1"="Level 1","2"="Level 2","3"="Level 3","4"="Level 4"]` |
-| Mode                       | Number               | Mode                                     | Value mapping `["0"="Standard","1"="Natural","2"="Sleep"]` |
+| Mode                       | Number               | Fan Mode                                 | Value mapping `["0"="Standard","1"="Natural","2"="Sleep"]` |
 | HorizontalSwing            | Switch               | Oscillation                              |            |
 | HorizontalAngle            | Number:Angle         | Oscillation Angle                        | Value mapping `["30"="30","60"="60","90"="90","120"="120","150"="150"]` |
 | MotorControl               | String               | Move Direction                           | Write only. Turns the fan head a step; sends 2 for left and 1 for right, as the Mi Home app does |
@@ -1855,7 +1865,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | On                         | Switch               | Power                                    |            |
 | SpeedLevel                 | Dimmer               | Fan Speed                                |            |
 | FanLevel                   | Number               | Fan Level                                | Value mapping `["1"="Level 1","2"="Level 2","3"="Level 3","4"="Level 4"]` |
-| Mode                       | Number               | Mode                                     | Value mapping `["0"="Standard","1"="Natural","2"="Sleep"]` |
+| Mode                       | Number               | Fan Mode                                 | Value mapping `["0"="Standard","1"="Natural","2"="Sleep"]` |
 | HorizontalSwing            | Switch               | Oscillation                              |            |
 | HorizontalAngle            | Number:Angle         | Oscillation Angle                        | Value mapping `["30"="30","60"="60","90"="90","120"="120","150"="150"]` |
 | MotorControl               | String               | Move Direction                           | Write only. Turns the fan head a step; sends 2 for left and 1 for right, as the Mi Home app does |
@@ -5375,57 +5385,54 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| power                      | Switch               | Power                                    |            |
+| on                         | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| colour_temperature         | Number               | Color Temperature                        |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
 
 ### IKEA E27 white spectrum clear (<a name="ikea-light-led1546g12">ikea.light.led1546g12</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| power                      | Switch               | Power                                    |            |
+| on                         | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| colour_temperature         | Number               | Color Temperature                        |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
 
 ### IKEA E14 white spectrum (<a name="ikea-light-led1536g5">ikea.light.led1536g5</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| power                      | Switch               | Power                                    |            |
+| on                         | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| colour_temperature         | Number               | Color Temperature                        |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
 
 ### IKEA GU10 white spectrum (<a name="ikea-light-led1537r6">ikea.light.led1537r6</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| power                      | Switch               | Power                                    |            |
+| on                         | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| colour_temperature         | Number               | Color Temperature                        |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
 
 ### IKEA E27 warm white (<a name="ikea-light-led1623g12">ikea.light.led1623g12</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| power                      | Switch               | Power                                    |            |
+| on                         | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| colour_temperature         | Number               | Color Temperature                        |            |
 
 ### IKEA GU10 warm white (<a name="ikea-light-led1650r5">ikea.light.led1650r5</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| power                      | Switch               | Power                                    |            |
+| on                         | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| colour_temperature         | Number               | Color Temperature                        |            |
 
 ### IKEA E14 warm white (<a name="ikea-light-led1649c5">ikea.light.led1649c5</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| power                      | Switch               | Power                                    |            |
+| on                         | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| colour_temperature         | Number               | Color Temperature                        |            |
 
 ### leshow fan (<a name="leshow-fan-ss4">leshow.fan.ss4</a>) Channels
 
@@ -5510,62 +5517,58 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| fault                      | Number               | Curtain - Device Fault                   | Value mapping `["0"="No faults"]` |
-| motor_control              | Number               | Curtain - Motor Control                  | Value mapping `["0"="Pause","1"="Open","2"="Close","3"="auto"]` |
-| current-position           | Number:Dimensionless | Curtain - Current Position               |            |
-| status                     | Number               | Curtain - Status                         | Value mapping `["0"="Stopped","1"="Opening","2"="Closing"]` |
-| target-position            | Number:Dimensionless | Curtain - Target Position                |            |
-| manual-enabled             | Number               | curtain_cfg - Manual Enabled             | Value mapping `["0"="Disable","1"="Enable"]` |
-| polarity                   | Number               | Curtain_cfg - Polarity                   | Value mapping `["0"="Positive","1"="Reverse"]` |
-| pos-limit                  | Number               | curtain_cfg - Position Limit             | Value mapping `["0"="Unlimit","1"="Limit"]` |
-| en_night_tip_light         | Number               | Curtain_cfg - En_night_tip_light         | Value mapping `["0"="Disable","1"="Enable"]` |
-| run-time                   | Number               | Curtain_cfg - Run-time                   |            |
-| adjust_value               | Number               | Motor_controller - Adjust_value          |            |
+| fault                      | Number               | Device Fault                             | Value mapping `["0"="No faults"]` |
+| motor_control              | Number               | Motor Control                            | Value mapping `["0"="Pause","1"="Open","2"="Close"]` |
+| current_position           | Number:Dimensionless | Current Position                         |            |
+| status                     | Number               | Status                                   | Value mapping `["0"="Stopped","1"="Opening","2"="Closing"]` |
+| target_position            | Number:Dimensionless | Target Position                          |            |
+| manual_enabled             | Number               | Manual Open/Close                        | Value mapping `["0"="Disable","1"="Enable"]` |
+| polarity                   | Number               | Opening Direction                        | Value mapping `["0"="Positive","1"="Reverse"]` |
+| pos_limit                  | Number               | Position Limit                           | Warning: setting Unlimited clears the stored curtain route (the Mi Home app asks for confirmation first); the route has to be set again afterwards. Value mapping `["0"="Unlimited","1"="Limit"]` |
+| en_night_tip_light         | Number               | Indicator Off at Night                   | Value mapping `["0"="Indicator On","1"="Off 21:00-09:00"]` |
+| run_time                   | Number               | Run Time                                 |            |
+| adjust_value               | Number               | Adjust Value                             |            |
 
 ### Aqara Curtain Controller A1 (<a name="lumi-curtain-hagl08">lumi.curtain.hagl08</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| fault                      | Number               | Curtain - Device Fault                   | Value mapping `["0"="No Faults"]` |
-| motor_control              | Number               | Curtain - Motor Control                  | Value mapping `["0"="Pause","1"="Open","2"="Close","3"="Toggle"]` |
-| current_position           | Number:Dimensionless | Curtain - Current Position               |            |
-| status                     | Number               | Curtain - Status                         | Value mapping `["0"="Stopped","1"="Opening","2"="Closing"]` |
-| target_position            | Number:Dimensionless | Curtain - Target Position                |            |
-| manual_enabled             | Number               | Curtain Config - Manual Pull To Start    | Value mapping `["0"="Disable","1"="Enable"]` |
-| polarity                   | Number               | Curtain Config - Motor Direction         | Value mapping `["0"="Normal","1"="Reversed"]` |
-| pos_limit                  | Number               | Curtain Config - Position Limit          | Value mapping `["0"="Unlimited","1"="Limit"]` |
-| en_night_tip_light         | Number               | Curtain Config - Night Indicator Light   | Value mapping `["0"="Disable","1"="Enable"]` |
-| run_time                   | Number               | Curtain Config - Run Time                |            |
-| f_one_position             | Number:Dimensionless | Remote Button - F1 Preset Position       |            |
-| f_two_position             | Number:Dimensionless | Remote Button - F2 Preset Position       |            |
-| f_three_position           | Number:Dimensionless | Remote Button - F3 Preset Position       |            |
+| fault                      | Number               | Device Fault                             | Value mapping `["0"="No Faults"]` |
+| motor_control              | Number               | Motor Control                            | Value mapping `["0"="Pause","1"="Open","2"="Close"]` |
+| current_position           | Number:Dimensionless | Current Position                         |            |
+| status                     | Number               | Status                                   | Value mapping `["0"="Stopped","1"="Opening","2"="Closing"]` |
+| target_position            | Number:Dimensionless | Target Position                          |            |
+| manual_enabled             | Number               | Manual Open/Close                        | Value mapping `["0"="Disable","1"="Enable"]` |
+| polarity                   | Number               | Opening Direction                        | Value mapping `["0"="Normal","1"="Reversed"]` |
+| pos_limit                  | Number               | Position Limit                           | Warning: setting Unlimited clears the stored curtain route (the Mi Home app asks for confirmation first); the route has to be set again afterwards. Value mapping `["0"="Unlimited","1"="Limit"]` |
+| en_night_tip_light         | Number               | Indicator Off at Night                   | Value mapping `["0"="Indicator On","1"="Off 21:00-09:00"]` |
+| run_time                   | Number               | Run Time                                 |            |
+| f_one_position             | Number:Dimensionless | F1 Preset Position                       |            |
+| f_two_position             | Number:Dimensionless | F2 Preset Position                       |            |
+| f_three_position           | Number:Dimensionless | F3 Preset Position                       |            |
 
 ### Mi Smart Home Hub (<a name="lumi-gateway-mgl03">lumi.gateway.mgl03</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| telnetEnable               | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
-| doorbellVol                | Number               | Doorbell Volume                          |            |
-| gatewayVol                 | Number               | Gateway Volume                           |            |
-| alarmingVol                | Number               | Alarming Volume                          |            |
-| doorbellPush               | String               | Doorbell Push                            |            |
+| telnet_enable              | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
 
 ### Mi smart Home Gateway Hub (<a name="lumi-gateway-mieu01">lumi.gateway.mieu01</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
 | guard                      | Switch               | Guard                                    |            |
-| corridor                   | Switch               | Automatic Night Light                    |            |
+| corridor                   | Switch               | Induction Night Light                    |            |
 | nightlight                 | Color                | Night Light                              |            |
 | rgb                        | Color                | Colored Light                            |            |
 | doorbell_volume            | Number               | Doorbell Volume                          |            |
 | alarming_volume            | Number               | Alarming Volume                          |            |
 | gateway_volume             | Number               | Gateway Volume                           |            |
-| arming_time                | Number:Time          | Arming Time                              |            |
-| corridor_on_time           | Number:Time          | Corridor on time                         |            |
-| language                   | String               | Voice prompt Language                    |            |
+| arm_wait_time              | Number:Time          | Guard Activation Countdown               |            |
+| corridor_on_time           | Number:Time          | Corridor On Time                         |            |
+| language                   | String               | Voice Prompt Language                    |            |
 | zigbee_channel             | String               | Zigbee Channel                           |            |
-| lumi_bind                  | String               | Lumi_bind info                           |            |
+| lumi_bind                  | String               | Lumi Bind Info                           |            |
 | doorbell_push              | String               | Doorbell Push                            |            |
 | fm_power                   | Switch               | FM Radio Power                           | Starts or stops the FM (internet) radio. Experimental, please provide feedback on the community forum. |
 | fm_volume                  | Dimmer               | FM Radio Volume                          | Experimental, please provide feedback on the community forum. |
@@ -5576,43 +5579,43 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| telnetEnable               | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
-| doorbellVol                | Number               | Doorbell Volume                          |            |
-| gatewayVol                 | Number               | Gateway Volume                           |            |
-| alarmingVol                | Number               | Alarming Volume                          |            |
-| doorbellPush               | String               | Doorbell Push                            |            |
-| fmPower                    | Switch               | FM Radio Power                           | Starts or stops the FM (internet) radio. Experimental, please provide feedback on the community forum. |
-| fmVolume                   | Dimmer               | FM Radio Volume                          | Experimental, please provide feedback on the community forum. |
-| fmStatus                   | String               | FM Radio Status                          | Experimental, please provide feedback on the community forum. |
-| fmProgram                  | Number               | FM Radio Program                         | Id of the current radio program. Experimental, please provide feedback on the community forum. |
+| telnet_enable              | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
+| doorbell_volume            | Number               | Doorbell Volume                          |            |
+| gateway_volume             | Number               | Gateway Volume                           |            |
+| alarming_volume            | Number               | Alarming Volume                          |            |
+| doorbell_push              | String               | Doorbell Push                            |            |
+| fm_power                   | Switch               | FM Radio Power                           | Starts or stops the FM (internet) radio. Experimental, please provide feedback on the community forum. |
+| fm_volume                  | Dimmer               | FM Radio Volume                          | Experimental, please provide feedback on the community forum. |
+| fm_status                  | String               | FM Radio Status                          | Experimental, please provide feedback on the community forum. |
+| fm_program                 | Number               | FM Radio Program                         | Id of the current radio program. Experimental, please provide feedback on the community forum. |
 
 ### Mi smart Home GatewayHub v2 (<a name="lumi-gateway-v2">lumi.gateway.v2</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| telnetEnable               | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
-| doorbellVol                | Number               | Doorbell Volume                          |            |
-| gatewayVol                 | Number               | Gateway Volume                           |            |
-| alarmingVol                | Number               | Alarming Volume                          |            |
-| doorbellPush               | String               | Doorbell Push                            |            |
-| fmPower                    | Switch               | FM Radio Power                           | Starts or stops the FM (internet) radio. Experimental, please provide feedback on the community forum. |
-| fmVolume                   | Dimmer               | FM Radio Volume                          | Experimental, please provide feedback on the community forum. |
-| fmStatus                   | String               | FM Radio Status                          | Experimental, please provide feedback on the community forum. |
-| fmProgram                  | Number               | FM Radio Program                         | Id of the current radio program. Experimental, please provide feedback on the community forum. |
+| telnet_enable              | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
+| doorbell_volume            | Number               | Doorbell Volume                          |            |
+| gateway_volume             | Number               | Gateway Volume                           |            |
+| alarming_volume            | Number               | Alarming Volume                          |            |
+| doorbell_push              | String               | Doorbell Push                            |            |
+| fm_power                   | Switch               | FM Radio Power                           | Starts or stops the FM (internet) radio. Experimental, please provide feedback on the community forum. |
+| fm_volume                  | Dimmer               | FM Radio Volume                          | Experimental, please provide feedback on the community forum. |
+| fm_status                  | String               | FM Radio Status                          | Experimental, please provide feedback on the community forum. |
+| fm_program                 | Number               | FM Radio Program                         | Id of the current radio program. Experimental, please provide feedback on the community forum. |
 
 ### Mi smart Home Gateway Hub v3 (<a name="lumi-gateway-v3">lumi.gateway.v3</a>) Channels
 
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
-| telnetEnable               | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
-| doorbellVol                | Number               | Doorbell Volume                          |            |
-| gatewayVol                 | Number               | Gateway Volume                           |            |
-| alarmingVol                | Number               | Alarming Volume                          |            |
-| doorbellPush               | String               | Doorbell Push                            |            |
-| fmPower                    | Switch               | FM Radio Power                           | Starts or stops the FM (internet) radio. Experimental, please provide feedback on the community forum. |
-| fmVolume                   | Dimmer               | FM Radio Volume                          | Experimental, please provide feedback on the community forum. |
-| fmStatus                   | String               | FM Radio Status                          | Experimental, please provide feedback on the community forum. |
-| fmProgram                  | Number               | FM Radio Program                         | Id of the current radio program. Experimental, please provide feedback on the community forum. |
+| telnet_enable              | Switch               | Enable Telnet                            | Access the device with telnet to further unlock developer mode. See forum |
+| doorbell_volume            | Number               | Doorbell Volume                          |            |
+| gateway_volume             | Number               | Gateway Volume                           |            |
+| alarming_volume            | Number               | Alarming Volume                          |            |
+| doorbell_push              | String               | Doorbell Push                            |            |
+| fm_power                   | Switch               | FM Radio Power                           | Starts or stops the FM (internet) radio. Experimental, please provide feedback on the community forum. |
+| fm_volume                  | Dimmer               | FM Radio Volume                          | Experimental, please provide feedback on the community forum. |
+| fm_status                  | String               | FM Radio Status                          | Experimental, please provide feedback on the community forum. |
+| fm_program                 | Number               | FM Radio Program                         | Id of the current radio program. Experimental, please provide feedback on the community forum. |
 
 ### Aqara LED Light Bulb (Tunable White) (<a name="lumi-light-aqcn02">lumi.light.aqcn02</a>) Channels
 
@@ -5655,10 +5658,9 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | Channel                    | Type                 | Description                              | Comment    |
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
-| load_power                 | Number               | Load Power                               |            |
-| en_night_tip_light         | Switch               | Led Light                                |            |
-| poweroff_memory            | Switch               | Poweroff Memory                          |            |
-| max_power                  | Number               | Max Power                                |            |
+| load_power                 | Number:Power         | Load Power                               |            |
+| en_night_tip_light         | Switch               | Indicator Off at Night                   |            |
+| max_power                  | Number:Power         | Maximum Power Limit                      |            |
 | log                        | String               | Device Log                               | This channel uses cloud to get data. See widget market place for suitable widget to display the data. |
 
 ### Mi Window and Door Sensor (<a name="lumi-sensor_magnet-v2">lumi.sensor_magnet.v2</a>) Channels
@@ -5699,7 +5701,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | temperature                | Number:Temperature   | Temperature                              |            |
 | humidity                   | Number:Dimensionless | Humidity                                 |            |
-| pressure                   | Number:Pressure      | pressure                                 |            |
+| pressure                   | Number:Pressure      | Pressure                                 |            |
 
 ### Mi Robot Vacuum-Mop Essential (<a name="mijia-vacuum-v2">mijia.vacuum.v2</a>) Channels
 
@@ -6425,7 +6427,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -6441,7 +6443,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -6549,7 +6551,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | delayoff                   | Number:Time          | Delay Off                                | Turns the light off after the set time, 0 cancels the timer |
@@ -6560,7 +6562,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | delayoff                   | Number:Time          | Delay Off                                | Turns the light off after the set time, 0 cancels the timer |
@@ -6571,7 +6573,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | delayoff                   | Number:Time          | Delay Off                                | Turns the light off after the set time, 0 cancels the timer |
@@ -6584,7 +6586,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | brightness                 | Dimmer               | Brightness                               |            |
 | cct                        | Number:Temperature   | Color Temperature                        |            |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Reading","2"="Warm","3"="Midnight","4"="Ambilight"]` |
-| cid                        | Number               | Hue                                      |            |
+| color                      | Color                | Color                                    | Only the hue can be set, use cct for white. The hue is also shown while the light is white |
 | switch_en                  | Switch               | Wall Switch Scenes                       | Enables switching between scenes with the wall switch |
 
 ### Philips Light (<a name="philips-light-cbulbs">philips.light.cbulbs</a>) Channels
@@ -6595,7 +6597,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | brightness                 | Dimmer               | Brightness                               |            |
 | cct                        | Number:Temperature   | Color Temperature                        |            |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Reading","2"="Warm","3"="Midnight","4"="Ambilight"]` |
-| cid                        | Number               | Hue                                      |            |
+| color                      | Color                | Color                                    | Only the hue can be set, use cct for white. The hue is also shown while the light is white |
 | switch_en                  | Switch               | Wall Switch Scenes                       | Enables switching between scenes with the wall switch |
 
 ### Philips PingYi Ceiling Light 130W (<a name="philips-light-ce130c">philips.light.ce130c</a>) Channels
@@ -6823,7 +6825,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -6915,7 +6917,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | brightness                 | Dimmer               | Brightness                               |            |
 | cct                        | Number:Temperature   | Color Temperature                        |            |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Reading","2"="Warm","3"="Midnight","4"="Ambilight"]` |
-| cid                        | Number               | Hue                                      |            |
+| color                      | Color                | Color                                    | Only the hue can be set, use cct for white. The hue is also shown while the light is white |
 | switch_en                  | Switch               | Wall Switch Scenes                       | Enables switching between scenes with the wall switch |
 
 ### ZhiRui Dimmable Downlight (<a name="philips-light-dlight">philips.light.dlight</a>) Channels
@@ -6940,7 +6942,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | delayoff                   | Number:Time          | Delay Off                                | Turns the light off after the set time, 0 cancels the timer |
@@ -7090,7 +7092,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -7106,7 +7108,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -7122,7 +7124,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -7138,7 +7140,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -7314,7 +7316,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Forest Bathing","2"="Pink Romance","3"="Sunset Glow","4"="Ocean and Sky","5"="Screen Reading"]` |
 | bl                         | Switch               | Smart Midnight Light                     |            |
 | ms                         | Switch               | Auto Power Off when Asleep (Mi Band)     |            |
@@ -7646,7 +7648,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | mode                       | Number               | Scene                                    | Value mapping `["0"="Manual","1"="Passion Party","2"="Romantic Time","3"="Bright","4"="Warm"]` |
 | brightness                 | Dimmer               | Brightness                               |            |
 | cct                        | Number:Temperature   | Color Temperature                        |            |
-| color                      | Color                | Color                                    | RGB color of the light. The brightness part of a color command scales the RGB value, use the brightness channel to dim the light. |
+| color                      | Color                | Color                                    |            |
 | colorMode                  | Number               | Color Mode                               | Value mapping `["0"="White","1"="Color"]` |
 | dv                         | Number:Time          | Delayed Turn-off                         |            |
 | WallSceneEn                | Switch               | Wall Switch Scenes                       |            |
@@ -7660,7 +7662,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | on                         | Switch               | Power                                    |            |
 | mode                       | Number               | Scene                                    | 0 is the color set with the color channel or a custom mode selected with the custom mode channel. Value mapping `["0"="Custom","1"="Feeling of Love","2"="Cozy Bonfire","3"="Northern European Aurora","4"="Beach Walk","5"="Dreamlike Colors","6"="Midsummer","7"="Rapid Changes","8"="Seasons"]` |
 | brightness                 | Dimmer               | Brightness                               |            |
-| color                      | Color                | Color                                    | RGB color of the light. The brightness part of a color command scales the RGB value, use the brightness channel to dim the light. |
+| color                      | Color                | Color                                    |            |
 | musicSync                  | Switch               | Music Sync                               | Interaction of light and sound. |
 | tvSync                     | Switch               | TV Sync                                  | The color follows the picture of a connected Xiaomi TV. The Mi Home app of the strip5 and of strip3 with firmware up to 2.1.8_0026 does not offer to switch it. |
 | tvConnected                | Switch               | TV Connected                             |            |
@@ -7680,7 +7682,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | on                         | Switch               | Power                                    |            |
 | mode                       | Number               | Scene                                    | 0 is the color set with the color channel or a custom mode selected with the custom mode channel. Value mapping `["0"="Custom","1"="Feeling of Love","2"="Cozy Bonfire","3"="Northern European Aurora","4"="Beach Walk","5"="Dreamlike Colors","6"="Midsummer","7"="Rapid Changes","8"="Seasons"]` |
 | brightness                 | Dimmer               | Brightness                               |            |
-| color                      | Color                | Color                                    | RGB color of the light. The brightness part of a color command scales the RGB value, use the brightness channel to dim the light. |
+| color                      | Color                | Color                                    |            |
 | musicSync                  | Switch               | Music Sync                               | Interaction of light and sound. |
 | tvSync                     | Switch               | TV Sync                                  | The color follows the picture of a connected Xiaomi TV. The Mi Home app of the strip5 and of strip3 with firmware up to 2.1.8_0026 does not offer to switch it. |
 | tvConnected                | Switch               | TV Connected                             |            |
@@ -7699,7 +7701,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | delayoff                   | Number:Time          | Delay Off                                | Turns the light off after the set time, 0 cancels the timer |
@@ -7806,7 +7808,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -7836,7 +7838,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 |----------------------------|----------------------|------------------------------------------|------------|
 | power                      | Switch               | Power                                    |            |
 | brightness                 | Dimmer               | Brightness                               |            |
-| cct                        | Dimmer               | Correlated Color Temperature             |            |
+| color_temperature          | Dimmer               | Color Temperature                        | 0 is cold, 100 is warm (the Mi Home app shows 1 as warm and 100 as cold). |
 | scene                      | Number               | Scene                                    | Value mapping `["1"="Bright","2"="TV","3"="Warm","4"="Midnight"]` |
 | dv                         | Number:Time          | Delay Off Countdown                      |            |
 | bl                         | Switch               | Smart Midnight Light                     |            |
@@ -12130,8 +12132,8 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | delay                      | Switch               | Turn-Off Delay                           |            |
 | delay_time                 | Number:Time          | Turn-Off Delay Time                      |            |
 | delay_remain_time          | Number:Time          | Turn-Off Delay Remaining                 |            |
-| clean                      | Switch               | Start Cleaning                           | Starts the 30 minute cleaning cycle while the humidifier is off; the cleaning time left shows the progress. Switch the humidifier off to stop |
 | clean_time_left            | Number:Time          | Cleaning Time Left                       |            |
+| clean                      | Switch               | Start Cleaning                           | Starts the 30 minute cleaning cycle while the humidifier is off; the cleaning time left shows the progress. Switch the humidifier off to stop |
 | actions                    | String               | Actions                                  | The filter reset is not yet confirmed on a device; Value mapping `["reset-filter-life"="Reset Filter Life"]` |
 
 ### Mijia Mist-Free Humidifier 3 400mL/h (<a name="xiaomi-humidifier-4lite">xiaomi.humidifier.4lite</a>) Channels
@@ -12240,8 +12242,8 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | water_status               | Number               | Water                                    | Value mapping `["0"="Normal","1"="Low Water"]` |
 | overwet_protection         | Switch               | Over-Humidity Protection                 | Switches to a lower level when the ambient humidity is too high |
 | dry_left_time              | Number:Time          | Drying Time Left                         |            |
-| clean                      | Switch               | Start Cleaning                           | Starts the 30 minute cleaning cycle while the humidifier is off; the cleaning time left shows the progress. Switch the humidifier off to stop |
 | clean_time_left            | Number:Time          | Cleaning Time Left                       |            |
+| clean                      | Switch               | Start Cleaning                           | Starts the 30 minute cleaning cycle while the humidifier is off; the cleaning time left shows the progress. Switch the humidifier off to stop |
 | led                        | Switch               | Display                                  |            |
 | led_brightness             | Number               | Display Brightness                       | Value mapping `["0"="Dim","1"="Bright"]` |
 | filter_life_level          | Number:Dimensionless | Filter Life                              |            |
@@ -12344,6 +12346,225 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | lift_remember_temp         | Switch               | Remember Temperature After Lifting       |            |
 | boiling_reminder           | Switch               | Boiling Reminder                         |            |
 | keep_warm_reminder         | Switch               | Keep Warm Reminder                       |            |
+
+### Xiaomi Smart LED Bulb (White and Color) (<a name="xiaomi-light-bulb">xiaomi.light.bulb</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| color                      | Color                | Color                                    |            |
+| color_mode                 | Number               | Color Mode                               | Value mapping `["1"="Color","2"="Color Temperature"]` |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="Lighting","1"="Warm White","2"="Sunlight","3"="Cool White","4"="Night Light","5"="TV","6"="Plant Growth","7"="Fireplace","8"="Fall","9"="Romance","10"="Gathering","11"="Spring","12"="Summer","13"="Jungle","14"="Ocean","15"="Christmas","16"="Halloween"]` |
+| flow_speed                 | Number               | Flow Speed                               | Value mapping `["0"="Slow","1"="Medium","2"="Fast"]` |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM-HH:MM`, for example `23:00-06:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, color mode, brightness, color temperature and color as `<mode>-<color mode>-<brightness>-<color temperature>-<color>`, for example `0-0-100-2700-0` |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, color mode, brightness, color temperature and color as `<mode>-<color mode>-<brightness>-<color temperature>-<color>`, for example `0-0-100-2700-0` |
+| wall_switch_th             | String               | Wall Switch Mode 3                       |            |
+
+### Xiaomi Smart LED Bulb (White and Color) (<a name="xiaomi-light-bulbtw">xiaomi.light.bulbtw</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| color                      | Color                | Color                                    |            |
+| color_mode                 | Number               | Color Mode                               | Value mapping `["1"="Color","2"="Color Temperature"]` |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="Lighting","1"="Warm White","2"="Sunlight","3"="Cool White","4"="Night Light","5"="TV","6"="Plant Growth","7"="Fireplace","8"="Fall","9"="Romance","10"="Gathering","11"="Spring","12"="Summer","13"="Jungle","14"="Ocean","15"="Christmas","16"="Halloween"]` |
+| flow_speed                 | Number               | Flow Speed                               | Value mapping `["0"="Slow","1"="Medium","2"="Fast"]` |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM-HH:MM`, for example `23:00-06:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, color mode, brightness, color temperature and color as `<mode>-<color mode>-<brightness>-<color temperature>-<color>`, for example `0-0-100-2700-0` |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, color mode, brightness, color temperature and color as `<mode>-<color mode>-<brightness>-<color temperature>-<color>`, for example `0-0-100-2700-0` |
+
+### Mijia Ceiling Light D20 (<a name="xiaomi-light-ceil01">xiaomi.light.ceil01</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="None","1"="Bright","2"="Leisure","3"="TV","4"="Warm","5"="Night Light"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| flex_switch                | Switch               | Flex Switch                              | Needs a wall switch with Flex Switch functionality, set to "Smart bulb mode" |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM:00-HH:MM:00`, for example `21:00:00-06:00:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_th             | String               | Wall Switch Mode 3                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| radar_auto                 | Switch               | Auto Light On/Off                        |            |
+| effect_time                | String               | Auto Light On/Off Time Period            | Start and end time as `HH:MM-HH:MM`, for example `18:00-07:00` |
+| ambient_light_range        | Number               | Ambient Light Range                      | Value mapping `["88"="Dark","242"="Darker","244"="Bright","255"="Adaptive Brightness"]` |
+| occupancy_status           | Number               | Occupancy Status                         | Value mapping `["0"="No One","1"="Has One","2"="Disabled"]` |
+| no_one_determine_time      | Number:Time          | No Presence Turn-off Delay               |            |
+| detection_sensitivity      | Number               | Detection Sensitivity                    | Value mapping `["1"="Low","2"="Medium","3"="High"]` |
+
+### Mijia Ceiling Light D30 (<a name="xiaomi-light-ceil02">xiaomi.light.ceil02</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="None","1"="Bright","2"="Leisure","3"="TV","4"="Warm","5"="Night Light"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| flex_switch                | Switch               | Flex Switch                              | Needs a wall switch with Flex Switch functionality, set to "Smart bulb mode" |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM:00-HH:MM:00`, for example `21:00:00-06:00:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_th             | String               | Wall Switch Mode 3                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+
+### Mijia Ceiling Light D40 (<a name="xiaomi-light-ceil03">xiaomi.light.ceil03</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="None","1"="Bright","2"="Leisure","3"="TV","4"="Warm","5"="Night Light"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| flex_switch                | Switch               | Flex Switch                              | Needs a wall switch with Flex Switch functionality, set to "Smart bulb mode" |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM:00-HH:MM:00`, for example `21:00:00-06:00:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_th             | String               | Wall Switch Mode 3                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+
+### Xiaomi Smart Ceiling Light D20 (<a name="xiaomi-light-d20">xiaomi.light.d20</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="None","1"="Bright","2"="Leisure","3"="TV","4"="Warm","5"="Night Light"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM:00-HH:MM:00`, for example `21:00:00-06:00:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_th             | String               | Wall Switch Mode 3                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| radar_auto                 | Switch               | Auto Light On/Off                        |            |
+| effect_time                | String               | Auto Light On/Off Time Period            | Start and end time as `HH:MM-HH:MM`, for example `18:00-07:00` |
+| occupancy_status           | Number               | Occupancy Status                         | Value mapping `["0"="No One","1"="Has One","-1"="Disabled"]` |
+| no_one_determine_time      | Number:Time          | No Presence Turn-off Delay               |            |
+| detection_sensitivity      | Number               | Detection Sensitivity                    | Value mapping `["1"="Low","2"="Medium","3"="High"]` |
+
+### Xiaomi Smart Ceiling Light D30 (<a name="xiaomi-light-d30">xiaomi.light.d30</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="None","1"="Bright","2"="Leisure","3"="TV","4"="Warm","5"="Night Light"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM:00-HH:MM:00`, for example `21:00:00-06:00:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_th             | String               | Wall Switch Mode 3                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+
+### Xiaomi Smart Ceiling Light D40 (<a name="xiaomi-light-d40">xiaomi.light.d40</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="None","1"="Bright","2"="Leisure","3"="TV","4"="Warm","5"="Night Light"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| night_light_switch         | Switch               | Smart Night Light                        |            |
+| enable_time_period         | String               | Smart Night Light Time Period            | Start and end time as `HH:MM:00-HH:MM:00`, for example `21:00:00-06:00:00` |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| wall_switch_en             | Switch               | Wall Switch Modes                        |            |
+| wall_switch_first          | String               | Wall Switch Mode 1                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_sec            | String               | Wall Switch Mode 2                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+| wall_switch_th             | String               | Wall Switch Mode 3                       | Mode, brightness and color temperature as `<mode>-<brightness>-<color temperature>`, for example `2-100-4000`; mode 0 is custom |
+
+### Mijia LED Desk Lamp 2 (<a name="xiaomi-light-lamp31">xiaomi.light.lamp31</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="Auto","1"="Reading","2"="Computer","3"="Warmth","4"="Leisure","5"="Office","6"="Entertainment"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On","2"="Off"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| focus_mode                 | Switch               | Focus Mode                               |            |
+| focus_time                 | Number:Time          | Focus Time                               |            |
+| rest_time                  | Number:Time          | Focus Rest Time                          |            |
+| focus_cycles               | Number               | Focus Cycles                             |            |
+
+### Xiaomi LED Desk Lamp 2 (<a name="xiaomi-light-lamp32">xiaomi.light.lamp32</a>) Channels
+
+| Channel                    | Type                 | Description                              | Comment    |
+|----------------------------|----------------------|------------------------------------------|------------|
+| on                         | Switch               | Power                                    |            |
+| brightness                 | Dimmer               | Brightness                               |            |
+| color_temperature          | Number:Temperature   | Color Temperature                        |            |
+| mode                       | Number               | Mode                                     | Value mapping `["0"="Auto","1"="Reading","2"="Computer","3"="Warmth","4"="Leisure","5"="Office","6"="Entertainment"]` |
+| default_power_on_state     | Number               | Power-On State                           | Value mapping `["0"="Restore","1"="On","2"="Off"]` |
+| light_on_gradient_time     | Number:Time          | Brightening Time                         |            |
+| light_off_gradient_time    | Number:Time          | Dimming Time                             |            |
+| delay                      | Switch               | Delayed Turn-off                         |            |
+| delay_time                 | Number:Time          | Delayed Turn-off Time                    |            |
+| delay_remain_time          | Number:Time          | Delayed Turn-off Remaining Time          |            |
+| focus_mode                 | Switch               | Focus Mode                               |            |
+| focus_time                 | Number:Time          | Focus Time                               |            |
+| rest_time                  | Number:Time          | Focus Rest Time                          |            |
+| focus_cycles               | Number               | Focus Cycles                             |            |
 
 ### Mijia Smart Pet Fountain 2 (<a name="xiaomi-pet_waterer-70m2">xiaomi.pet_waterer.70m2</a>) Channels
 
@@ -12766,7 +12987,7 @@ Note, not all the values need to be in the json file, e.g. a subset of the param
 | fault                      | Number               | Robot Cleaner - Device Fault             | Value mapping `["0"="No Faults","1"="Left Wheel Stuck","2"="Right Wheel Stuck","3"="Bumper Stuck","4"="Side Brush Stuck","5"="Cliff Sensor Error","6"="Wheels Suspended","7"="Fan Error","8"="Low Battery","9"="Return To Dock Failed","10"="Robot Trapped","11"="Left Wheel Error","12"="Right Wheel Error","13"="Side Brush Error","14"="Battery Temperature Error","15"="Slope Detected"]` |
 | sweep_type                 | Number               | Robot Cleaner - Cleanup Range            | Value mapping `["1"="Whole House","2"="Spot","3"="Edge"]` |
 | suction_level              | Number               | Robot Cleaner - Suction Level            | Value mapping `["0"="Silent","1"="Standard","2"="Strong"]` |
-| cleaning_area              | Number:Area          | Robot Cleaner - Cleaning Area            | The MIoT spec describes this value in units of 0.01 m², but the Mi Home app shows it unscaled as m². This channel follows the app. |
+| cleaning_area              | Number:Area          | Robot Cleaner - Cleaning Area            | The MIoT spec describes this value in units of 0.01 m2, but the Mi Home app shows it unscaled as m2. This channel follows the app. |
 | cleaning_time              | Number:Time          | Robot Cleaner - Cleaning Time            |            |
 | last_clean_time            | String               | Robot Cleaner - Last Clean Time          | Day, month, hour and minute of the last cleaning as ddMMHHmm, a day below 10 is reported without leading zero. The year is not reported. |
 | sweep_break_switch         | Switch               | Robot Cleaner - Resume After Charging    |            |
@@ -17721,7 +17942,7 @@ note: Autogenerated example. Replace the id (fan) in the channel with your own. 
 Group G_fan "Mi Smart Standing Fan 2 Lite" <status>
 Switch On "Power" (G_fan) {channel="miio:basic:fan:On"}
 Number FanLevel "Fan Level" (G_fan) {channel="miio:basic:fan:FanLevel"}
-Number Mode "Mode" (G_fan) {channel="miio:basic:fan:Mode"}
+Number Mode "Fan Mode" (G_fan) {channel="miio:basic:fan:Mode"}
 Switch HorizontalSwing "Oscillation" (G_fan) {channel="miio:basic:fan:HorizontalSwing"}
 Number:Time OffDelayTime "Power-Off Timer" (G_fan) {channel="miio:basic:fan:OffDelayTime"}
 Switch Alarm "Notification Sound" (G_fan) {channel="miio:basic:fan:Alarm"}
@@ -17755,7 +17976,7 @@ note: Autogenerated example. Replace the id (fan) in the channel with your own. 
 Group G_fan "Mi Smart Standing Fan 1C" <status>
 Switch On "Power" (G_fan) {channel="miio:basic:fan:On"}
 Number FanLevel "Fan Level" (G_fan) {channel="miio:basic:fan:FanLevel"}
-Number Mode "Mode" (G_fan) {channel="miio:basic:fan:Mode"}
+Number Mode "Fan Mode" (G_fan) {channel="miio:basic:fan:Mode"}
 Switch HorizontalSwing "Oscillation" (G_fan) {channel="miio:basic:fan:HorizontalSwing"}
 Number:Time OffDelayTime "Power-Off Timer" (G_fan) {channel="miio:basic:fan:OffDelayTime"}
 Switch Alarm "Notification Sound" (G_fan) {channel="miio:basic:fan:Alarm"}
@@ -17772,7 +17993,7 @@ Group G_fan "Mi Smart Tower Fan" <status>
 Switch On "Power" (G_fan) {channel="miio:basic:fan:On"}
 Dimmer SpeedLevel "Fan Speed" (G_fan) {channel="miio:basic:fan:SpeedLevel"}
 Number FanLevel "Fan Level" (G_fan) {channel="miio:basic:fan:FanLevel"}
-Number Mode "Mode" (G_fan) {channel="miio:basic:fan:Mode"}
+Number Mode "Fan Mode" (G_fan) {channel="miio:basic:fan:Mode"}
 Switch HorizontalSwing "Oscillation" (G_fan) {channel="miio:basic:fan:HorizontalSwing"}
 Number:Angle HorizontalAngle "Oscillation Angle" (G_fan) {channel="miio:basic:fan:HorizontalAngle"}
 String MotorControl "Move Direction" (G_fan) {channel="miio:basic:fan:MotorControl"}
@@ -17916,7 +18137,7 @@ Group G_fan "Xiaomi Smart Tower Fan" <status>
 Switch On "Power" (G_fan) {channel="miio:basic:fan:On"}
 Dimmer SpeedLevel "Fan Speed" (G_fan) {channel="miio:basic:fan:SpeedLevel"}
 Number FanLevel "Fan Level" (G_fan) {channel="miio:basic:fan:FanLevel"}
-Number Mode "Mode" (G_fan) {channel="miio:basic:fan:Mode"}
+Number Mode "Fan Mode" (G_fan) {channel="miio:basic:fan:Mode"}
 Switch HorizontalSwing "Oscillation" (G_fan) {channel="miio:basic:fan:HorizontalSwing"}
 Number:Angle HorizontalAngle "Oscillation Angle" (G_fan) {channel="miio:basic:fan:HorizontalAngle"}
 String MotorControl "Move Direction" (G_fan) {channel="miio:basic:fan:MotorControl"}
@@ -21709,9 +21930,9 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 
 ```java
 Group G_light "IKEA E27 white spectrum opal" <status>
-Switch power "Power" (G_light) {channel="miio:lumi:light:power"}
+Switch on "Power" (G_light) {channel="miio:lumi:light:on"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:lumi:light:brightness"}
-Number colour_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:colour_temperature"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:color_temperature"}
 ```
 
 ### IKEA E27 white spectrum clear (ikea.light.led1546g12) item file lines
@@ -21720,9 +21941,9 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 
 ```java
 Group G_light "IKEA E27 white spectrum clear" <status>
-Switch power "Power" (G_light) {channel="miio:lumi:light:power"}
+Switch on "Power" (G_light) {channel="miio:lumi:light:on"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:lumi:light:brightness"}
-Number colour_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:colour_temperature"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:color_temperature"}
 ```
 
 ### IKEA E14 white spectrum (ikea.light.led1536g5) item file lines
@@ -21731,9 +21952,9 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 
 ```java
 Group G_light "IKEA E14 white spectrum" <status>
-Switch power "Power" (G_light) {channel="miio:lumi:light:power"}
+Switch on "Power" (G_light) {channel="miio:lumi:light:on"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:lumi:light:brightness"}
-Number colour_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:colour_temperature"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:color_temperature"}
 ```
 
 ### IKEA GU10 white spectrum (ikea.light.led1537r6) item file lines
@@ -21742,9 +21963,9 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 
 ```java
 Group G_light "IKEA GU10 white spectrum" <status>
-Switch power "Power" (G_light) {channel="miio:lumi:light:power"}
+Switch on "Power" (G_light) {channel="miio:lumi:light:on"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:lumi:light:brightness"}
-Number colour_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:colour_temperature"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:color_temperature"}
 ```
 
 ### IKEA E27 warm white (ikea.light.led1623g12) item file lines
@@ -21753,9 +21974,8 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 
 ```java
 Group G_light "IKEA E27 warm white" <status>
-Switch power "Power" (G_light) {channel="miio:lumi:light:power"}
+Switch on "Power" (G_light) {channel="miio:lumi:light:on"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:lumi:light:brightness"}
-Number colour_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:colour_temperature"}
 ```
 
 ### IKEA GU10 warm white (ikea.light.led1650r5) item file lines
@@ -21764,9 +21984,8 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 
 ```java
 Group G_light "IKEA GU10 warm white" <status>
-Switch power "Power" (G_light) {channel="miio:lumi:light:power"}
+Switch on "Power" (G_light) {channel="miio:lumi:light:on"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:lumi:light:brightness"}
-Number colour_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:colour_temperature"}
 ```
 
 ### IKEA E14 warm white (ikea.light.led1649c5) item file lines
@@ -21775,9 +21994,8 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 
 ```java
 Group G_light "IKEA E14 warm white" <status>
-Switch power "Power" (G_light) {channel="miio:lumi:light:power"}
+Switch on "Power" (G_light) {channel="miio:lumi:light:on"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:lumi:light:brightness"}
-Number colour_temperature "Color Temperature" (G_light) {channel="miio:lumi:light:colour_temperature"}
 ```
 
 ### leshow fan (leshow.fan.ss4) item file lines
@@ -21880,17 +22098,17 @@ note: Autogenerated example. Replace the id (curtain) in the channel with your o
 
 ```java
 Group G_curtain "Xiaomiyoupin Curtain Controller (Wi-Fi)" <status>
-Number fault "Curtain - Device Fault" (G_curtain) {channel="miio:basic:curtain:fault"}
-Number motor_control "Curtain - Motor Control" (G_curtain) {channel="miio:basic:curtain:motor_control"}
-Number:Dimensionless current_position "Curtain - Current Position" (G_curtain) {channel="miio:basic:curtain:current-position"}
-Number status "Curtain - Status" (G_curtain) {channel="miio:basic:curtain:status"}
-Number:Dimensionless target_position "Curtain - Target Position" (G_curtain) {channel="miio:basic:curtain:target-position"}
-Number manual_enabled "curtain_cfg - Manual Enabled" (G_curtain) {channel="miio:basic:curtain:manual-enabled"}
-Number polarity "Curtain_cfg - Polarity" (G_curtain) {channel="miio:basic:curtain:polarity"}
-Number pos_limit "curtain_cfg - Position Limit" (G_curtain) {channel="miio:basic:curtain:pos-limit"}
-Number en_night_tip_light "Curtain_cfg - En_night_tip_light" (G_curtain) {channel="miio:basic:curtain:en_night_tip_light"}
-Number run_time "Curtain_cfg - Run-time" (G_curtain) {channel="miio:basic:curtain:run-time"}
-Number adjust_value "Motor_controller - Adjust_value" (G_curtain) {channel="miio:basic:curtain:adjust_value"}
+Number fault "Device Fault" (G_curtain) {channel="miio:basic:curtain:fault"}
+Number motor_control "Motor Control" (G_curtain) {channel="miio:basic:curtain:motor_control"}
+Number:Dimensionless current_position "Current Position" (G_curtain) {channel="miio:basic:curtain:current_position"}
+Number status "Status" (G_curtain) {channel="miio:basic:curtain:status"}
+Number:Dimensionless target_position "Target Position" (G_curtain) {channel="miio:basic:curtain:target_position"}
+Number manual_enabled "Manual Open/Close" (G_curtain) {channel="miio:basic:curtain:manual_enabled"}
+Number polarity "Opening Direction" (G_curtain) {channel="miio:basic:curtain:polarity"}
+Number pos_limit "Position Limit" (G_curtain) {channel="miio:basic:curtain:pos_limit"}
+Number en_night_tip_light "Indicator Off at Night" (G_curtain) {channel="miio:basic:curtain:en_night_tip_light"}
+Number run_time "Run Time" (G_curtain) {channel="miio:basic:curtain:run_time"}
+Number adjust_value "Adjust Value" (G_curtain) {channel="miio:basic:curtain:adjust_value"}
 ```
 
 ### Aqara Curtain Controller A1 (lumi.curtain.hagl08) item file lines
@@ -21899,19 +22117,19 @@ note: Autogenerated example. Replace the id (curtain) in the channel with your o
 
 ```java
 Group G_curtain "Aqara Curtain Controller A1" <status>
-Number fault "Curtain - Device Fault" (G_curtain) {channel="miio:basic:curtain:fault"}
-Number motor_control "Curtain - Motor Control" (G_curtain) {channel="miio:basic:curtain:motor_control"}
-Number:Dimensionless current_position "Curtain - Current Position" (G_curtain) {channel="miio:basic:curtain:current_position"}
-Number status "Curtain - Status" (G_curtain) {channel="miio:basic:curtain:status"}
-Number:Dimensionless target_position "Curtain - Target Position" (G_curtain) {channel="miio:basic:curtain:target_position"}
-Number manual_enabled "Curtain Config - Manual Pull To Start" (G_curtain) {channel="miio:basic:curtain:manual_enabled"}
-Number polarity "Curtain Config - Motor Direction" (G_curtain) {channel="miio:basic:curtain:polarity"}
-Number pos_limit "Curtain Config - Position Limit" (G_curtain) {channel="miio:basic:curtain:pos_limit"}
-Number en_night_tip_light "Curtain Config - Night Indicator Light" (G_curtain) {channel="miio:basic:curtain:en_night_tip_light"}
-Number run_time "Curtain Config - Run Time" (G_curtain) {channel="miio:basic:curtain:run_time"}
-Number:Dimensionless f_one_position "Remote Button - F1 Preset Position" (G_curtain) {channel="miio:basic:curtain:f_one_position"}
-Number:Dimensionless f_two_position "Remote Button - F2 Preset Position" (G_curtain) {channel="miio:basic:curtain:f_two_position"}
-Number:Dimensionless f_three_position "Remote Button - F3 Preset Position" (G_curtain) {channel="miio:basic:curtain:f_three_position"}
+Number fault "Device Fault" (G_curtain) {channel="miio:basic:curtain:fault"}
+Number motor_control "Motor Control" (G_curtain) {channel="miio:basic:curtain:motor_control"}
+Number:Dimensionless current_position "Current Position" (G_curtain) {channel="miio:basic:curtain:current_position"}
+Number status "Status" (G_curtain) {channel="miio:basic:curtain:status"}
+Number:Dimensionless target_position "Target Position" (G_curtain) {channel="miio:basic:curtain:target_position"}
+Number manual_enabled "Manual Open/Close" (G_curtain) {channel="miio:basic:curtain:manual_enabled"}
+Number polarity "Opening Direction" (G_curtain) {channel="miio:basic:curtain:polarity"}
+Number pos_limit "Position Limit" (G_curtain) {channel="miio:basic:curtain:pos_limit"}
+Number en_night_tip_light "Indicator Off at Night" (G_curtain) {channel="miio:basic:curtain:en_night_tip_light"}
+Number run_time "Run Time" (G_curtain) {channel="miio:basic:curtain:run_time"}
+Number:Dimensionless f_one_position "F1 Preset Position" (G_curtain) {channel="miio:basic:curtain:f_one_position"}
+Number:Dimensionless f_two_position "F2 Preset Position" (G_curtain) {channel="miio:basic:curtain:f_two_position"}
+Number:Dimensionless f_three_position "F3 Preset Position" (G_curtain) {channel="miio:basic:curtain:f_three_position"}
 ```
 
 ### Mi Smart Home Hub (lumi.gateway.mgl03) item file lines
@@ -21920,11 +22138,7 @@ note: Autogenerated example. Replace the id (gateway) in the channel with your o
 
 ```java
 Group G_gateway "Mi Smart Home Hub" <status>
-Switch telnetEnable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnetEnable"}
-Number doorbellVol "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbellVol"}
-Number gatewayVol "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gatewayVol"}
-Number alarmingVol "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarmingVol"}
-String doorbellPush "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbellPush"}
+Switch telnet_enable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnet_enable"}
 ```
 
 ### Mi smart Home Gateway Hub (lumi.gateway.mieu01) item file lines
@@ -21934,17 +22148,17 @@ note: Autogenerated example. Replace the id (gateway) in the channel with your o
 ```java
 Group G_gateway "Mi smart Home Gateway Hub" <status>
 Switch guard "Guard" (G_gateway) {channel="miio:gateway:gateway:guard"}
-Switch corridor "Automatic Night Light" (G_gateway) {channel="miio:gateway:gateway:corridor"}
+Switch corridor "Induction Night Light" (G_gateway) {channel="miio:gateway:gateway:corridor"}
 Color nightlight "Night Light" (G_gateway) {channel="miio:gateway:gateway:nightlight"}
 Color rgb "Colored Light" (G_gateway) {channel="miio:gateway:gateway:rgb"}
 Number doorbell_volume "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbell_volume"}
 Number alarming_volume "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarming_volume"}
 Number gateway_volume "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gateway_volume"}
-Number:Time arming_time "Arming Time" (G_gateway) {channel="miio:gateway:gateway:arming_time"}
-Number:Time corridor_on_time "Corridor on time" (G_gateway) {channel="miio:gateway:gateway:corridor_on_time"}
-String language "Voice prompt Language" (G_gateway) {channel="miio:gateway:gateway:language"}
+Number:Time arm_wait_time "Guard Activation Countdown" (G_gateway) {channel="miio:gateway:gateway:arm_wait_time"}
+Number:Time corridor_on_time "Corridor On Time" (G_gateway) {channel="miio:gateway:gateway:corridor_on_time"}
+String language "Voice Prompt Language" (G_gateway) {channel="miio:gateway:gateway:language"}
 String zigbee_channel "Zigbee Channel" (G_gateway) {channel="miio:gateway:gateway:zigbee_channel"}
-String lumi_bind "Lumi_bind info" (G_gateway) {channel="miio:gateway:gateway:lumi_bind"}
+String lumi_bind "Lumi Bind Info" (G_gateway) {channel="miio:gateway:gateway:lumi_bind"}
 String doorbell_push "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbell_push"}
 Switch fm_power "FM Radio Power" (G_gateway) {channel="miio:gateway:gateway:fm_power"}
 Dimmer fm_volume "FM Radio Volume" (G_gateway) {channel="miio:gateway:gateway:fm_volume"}
@@ -21958,15 +22172,15 @@ note: Autogenerated example. Replace the id (gateway) in the channel with your o
 
 ```java
 Group G_gateway "Mi smart Home Gateway Hub v1" <status>
-Switch telnetEnable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnetEnable"}
-Number doorbellVol "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbellVol"}
-Number gatewayVol "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gatewayVol"}
-Number alarmingVol "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarmingVol"}
-String doorbellPush "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbellPush"}
-Switch fmPower "FM Radio Power" (G_gateway) {channel="miio:gateway:gateway:fmPower"}
-Dimmer fmVolume "FM Radio Volume" (G_gateway) {channel="miio:gateway:gateway:fmVolume"}
-String fmStatus "FM Radio Status" (G_gateway) {channel="miio:gateway:gateway:fmStatus"}
-Number fmProgram "FM Radio Program" (G_gateway) {channel="miio:gateway:gateway:fmProgram"}
+Switch telnet_enable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnet_enable"}
+Number doorbell_volume "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbell_volume"}
+Number gateway_volume "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gateway_volume"}
+Number alarming_volume "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarming_volume"}
+String doorbell_push "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbell_push"}
+Switch fm_power "FM Radio Power" (G_gateway) {channel="miio:gateway:gateway:fm_power"}
+Dimmer fm_volume "FM Radio Volume" (G_gateway) {channel="miio:gateway:gateway:fm_volume"}
+String fm_status "FM Radio Status" (G_gateway) {channel="miio:gateway:gateway:fm_status"}
+Number fm_program "FM Radio Program" (G_gateway) {channel="miio:gateway:gateway:fm_program"}
 ```
 
 ### Mi smart Home GatewayHub v2 (lumi.gateway.v2) item file lines
@@ -21975,15 +22189,15 @@ note: Autogenerated example. Replace the id (gateway) in the channel with your o
 
 ```java
 Group G_gateway "Mi smart Home GatewayHub v2" <status>
-Switch telnetEnable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnetEnable"}
-Number doorbellVol "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbellVol"}
-Number gatewayVol "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gatewayVol"}
-Number alarmingVol "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarmingVol"}
-String doorbellPush "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbellPush"}
-Switch fmPower "FM Radio Power" (G_gateway) {channel="miio:gateway:gateway:fmPower"}
-Dimmer fmVolume "FM Radio Volume" (G_gateway) {channel="miio:gateway:gateway:fmVolume"}
-String fmStatus "FM Radio Status" (G_gateway) {channel="miio:gateway:gateway:fmStatus"}
-Number fmProgram "FM Radio Program" (G_gateway) {channel="miio:gateway:gateway:fmProgram"}
+Switch telnet_enable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnet_enable"}
+Number doorbell_volume "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbell_volume"}
+Number gateway_volume "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gateway_volume"}
+Number alarming_volume "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarming_volume"}
+String doorbell_push "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbell_push"}
+Switch fm_power "FM Radio Power" (G_gateway) {channel="miio:gateway:gateway:fm_power"}
+Dimmer fm_volume "FM Radio Volume" (G_gateway) {channel="miio:gateway:gateway:fm_volume"}
+String fm_status "FM Radio Status" (G_gateway) {channel="miio:gateway:gateway:fm_status"}
+Number fm_program "FM Radio Program" (G_gateway) {channel="miio:gateway:gateway:fm_program"}
 ```
 
 ### Mi smart Home Gateway Hub v3 (lumi.gateway.v3) item file lines
@@ -21992,15 +22206,15 @@ note: Autogenerated example. Replace the id (gateway) in the channel with your o
 
 ```java
 Group G_gateway "Mi smart Home Gateway Hub v3" <status>
-Switch telnetEnable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnetEnable"}
-Number doorbellVol "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbellVol"}
-Number gatewayVol "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gatewayVol"}
-Number alarmingVol "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarmingVol"}
-String doorbellPush "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbellPush"}
-Switch fmPower "FM Radio Power" (G_gateway) {channel="miio:gateway:gateway:fmPower"}
-Dimmer fmVolume "FM Radio Volume" (G_gateway) {channel="miio:gateway:gateway:fmVolume"}
-String fmStatus "FM Radio Status" (G_gateway) {channel="miio:gateway:gateway:fmStatus"}
-Number fmProgram "FM Radio Program" (G_gateway) {channel="miio:gateway:gateway:fmProgram"}
+Switch telnet_enable "Enable Telnet" (G_gateway) {channel="miio:gateway:gateway:telnet_enable"}
+Number doorbell_volume "Doorbell Volume" (G_gateway) {channel="miio:gateway:gateway:doorbell_volume"}
+Number gateway_volume "Gateway Volume" (G_gateway) {channel="miio:gateway:gateway:gateway_volume"}
+Number alarming_volume "Alarming Volume" (G_gateway) {channel="miio:gateway:gateway:alarming_volume"}
+String doorbell_push "Doorbell Push" (G_gateway) {channel="miio:gateway:gateway:doorbell_push"}
+Switch fm_power "FM Radio Power" (G_gateway) {channel="miio:gateway:gateway:fm_power"}
+Dimmer fm_volume "FM Radio Volume" (G_gateway) {channel="miio:gateway:gateway:fm_volume"}
+String fm_status "FM Radio Status" (G_gateway) {channel="miio:gateway:gateway:fm_status"}
+Number fm_program "FM Radio Program" (G_gateway) {channel="miio:gateway:gateway:fm_program"}
 ```
 
 ### Aqara LED Light Bulb (Tunable White) (lumi.light.aqcn02) item file lines
@@ -22061,10 +22275,9 @@ note: Autogenerated example. Replace the id (plug) in the channel with your own.
 ```java
 Group G_plug "Mi Smart Plug (Zigbee)" <status>
 Switch power "Power" (G_plug) {channel="miio:lumi:plug:power"}
-Number load_power "Load Power" (G_plug) {channel="miio:lumi:plug:load_power"}
-Switch en_night_tip_light "Led Light" (G_plug) {channel="miio:lumi:plug:en_night_tip_light"}
-Switch poweroff_memory "Poweroff Memory" (G_plug) {channel="miio:lumi:plug:poweroff_memory"}
-Number max_power "Max Power" (G_plug) {channel="miio:lumi:plug:max_power"}
+Number:Power load_power "Load Power" (G_plug) {channel="miio:lumi:plug:load_power"}
+Switch en_night_tip_light "Indicator Off at Night" (G_plug) {channel="miio:lumi:plug:en_night_tip_light"}
+Number:Power max_power "Maximum Power Limit" (G_plug) {channel="miio:lumi:plug:max_power"}
 String log "Device Log" (G_plug) {channel="miio:lumi:plug:log"}
 ```
 
@@ -22123,7 +22336,7 @@ note: Autogenerated example. Replace the id (weather) in the channel with your o
 Group G_weather "Aqara Temperature and Humidity Sensor" <status>
 Number:Temperature temperature "Temperature" (G_weather) {channel="miio:lumi:weather:temperature"}
 Number:Dimensionless humidity "Humidity" (G_weather) {channel="miio:lumi:weather:humidity"}
-Number:Pressure pressure "pressure" (G_weather) {channel="miio:lumi:weather:pressure"}
+Number:Pressure pressure "Pressure" (G_weather) {channel="miio:lumi:weather:pressure"}
 ```
 
 ### Mi Robot Vacuum-Mop Essential (mijia.vacuum.v2) item file lines
@@ -22987,7 +23200,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips Zhirui Ceiling Lamp Bedroom 40W" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -23006,7 +23219,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips Zhirui Ceiling Lamp Bedroom 28W" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -23132,7 +23345,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiRui E27 bulb" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Number:Time delayoff "Delay Off" (G_light) {channel="miio:basic:light:delayoff"}
@@ -23146,7 +23359,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiRui E14 Candle Lamp Frosted version" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Number:Time delayoff "Delay Off" (G_light) {channel="miio:basic:light:delayoff"}
@@ -23160,7 +23373,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiRui E14 Candle Lamp Crystal version" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Number:Time delayoff "Delay Off" (G_light) {channel="miio:basic:light:delayoff"}
@@ -23176,7 +23389,7 @@ Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
 Number:Temperature cct "Color Temperature" (G_light) {channel="miio:basic:light:cct"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
-Number cid "Hue" (G_light) {channel="miio:basic:light:cid"}
+Color color "Color" (G_light) {channel="miio:basic:light:color"}
 Switch switch_en "Wall Switch Scenes" (G_light) {channel="miio:basic:light:switch_en"}
 ```
 
@@ -23190,7 +23403,7 @@ Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
 Number:Temperature cct "Color Temperature" (G_light) {channel="miio:basic:light:cct"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
-Number cid "Hue" (G_light) {channel="miio:basic:light:cid"}
+Color color "Color" (G_light) {channel="miio:basic:light:color"}
 Switch switch_en "Wall Switch Scenes" (G_light) {channel="miio:basic:light:switch_en"}
 ```
 
@@ -23454,7 +23667,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips Connected Ceiling" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -23564,7 +23777,7 @@ Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
 Number:Temperature cct "Color Temperature" (G_light) {channel="miio:basic:light:cct"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
-Number cid "Hue" (G_light) {channel="miio:basic:light:cid"}
+Color color "Color" (G_light) {channel="miio:basic:light:color"}
 Switch switch_en "Wall Switch Scenes" (G_light) {channel="miio:basic:light:switch_en"}
 ```
 
@@ -23595,7 +23808,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiRui Downlight" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Number:Time delayoff "Delay Off" (G_light) {channel="miio:basic:light:delayoff"}
@@ -23766,7 +23979,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiYi Ceiling Lamp FL 40W" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -23785,7 +23998,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiYi Ceiling Lamp FL 28W" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -23804,7 +24017,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiYi Ceiling Lamp FL 80W" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -23823,7 +24036,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips Zhirui Ceiling Lamp Living room 80W" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -24035,7 +24248,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiRui Bedside Lamp" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
 Switch ms "Auto Power Off when Asleep (Mi Band)" (G_light) {channel="miio:basic:light:ms"}
@@ -24489,7 +24702,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips Connected Lights" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Number:Time delayoff "Delay Off" (G_light) {channel="miio:basic:light:delayoff"}
@@ -24617,7 +24830,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiYi Ceiling lamp" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -24653,7 +24866,7 @@ note: Autogenerated example. Replace the id (light) in the channel with your own
 Group G_light "Philips ZhiYi Strip" <status>
 Switch power "Power" (G_light) {channel="miio:basic:light:power"}
 Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
-Dimmer cct "Correlated Color Temperature" (G_light) {channel="miio:basic:light:cct"}
+Dimmer color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
 Number scene "Scene" (G_light) {channel="miio:basic:light:scene"}
 Number:Time dv "Delay Off Countdown" (G_light) {channel="miio:basic:light:dv"}
 Switch bl "Smart Midnight Light" (G_light) {channel="miio:basic:light:bl"}
@@ -29379,8 +29592,8 @@ Switch child_lock "Child Lock" (G_humidifier) {channel="miio:basic:humidifier:ch
 Switch delay "Turn-Off Delay" (G_humidifier) {channel="miio:basic:humidifier:delay"}
 Number:Time delay_time "Turn-Off Delay Time" (G_humidifier) {channel="miio:basic:humidifier:delay_time"}
 Number:Time delay_remain_time "Turn-Off Delay Remaining" (G_humidifier) {channel="miio:basic:humidifier:delay_remain_time"}
-Switch clean "Start Cleaning" (G_humidifier) {channel="miio:basic:humidifier:clean"}
 Number:Time clean_time_left "Cleaning Time Left" (G_humidifier) {channel="miio:basic:humidifier:clean_time_left"}
+Switch clean "Start Cleaning" (G_humidifier) {channel="miio:basic:humidifier:clean"}
 String actions "Actions" (G_humidifier) {channel="miio:basic:humidifier:actions"}
 ```
 
@@ -29504,8 +29717,8 @@ Number:Time delay_time "Turn-Off Delay Time" (G_humidifier) {channel="miio:basic
 Number water_status "Water" (G_humidifier) {channel="miio:basic:humidifier:water_status"}
 Switch overwet_protection "Over-Humidity Protection" (G_humidifier) {channel="miio:basic:humidifier:overwet_protection"}
 Number:Time dry_left_time "Drying Time Left" (G_humidifier) {channel="miio:basic:humidifier:dry_left_time"}
-Switch clean "Start Cleaning" (G_humidifier) {channel="miio:basic:humidifier:clean"}
 Number:Time clean_time_left "Cleaning Time Left" (G_humidifier) {channel="miio:basic:humidifier:clean_time_left"}
+Switch clean "Start Cleaning" (G_humidifier) {channel="miio:basic:humidifier:clean"}
 Switch led "Display" (G_humidifier) {channel="miio:basic:humidifier:led"}
 Number led_brightness "Display Brightness" (G_humidifier) {channel="miio:basic:humidifier:led_brightness"}
 Number:Dimensionless filter_life_level "Filter Life" (G_humidifier) {channel="miio:basic:humidifier:filter_life_level"}
@@ -29623,6 +29836,255 @@ Switch custom_knob_temp "Custom Knob Temperature" (G_kettle) {channel="miio:basi
 Switch lift_remember_temp "Remember Temperature After Lifting" (G_kettle) {channel="miio:basic:kettle:lift_remember_temp"}
 Switch boiling_reminder "Boiling Reminder" (G_kettle) {channel="miio:basic:kettle:boiling_reminder"}
 Switch keep_warm_reminder "Keep Warm Reminder" (G_kettle) {channel="miio:basic:kettle:keep_warm_reminder"}
+```
+
+### Xiaomi Smart LED Bulb (White and Color) (xiaomi.light.bulb) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Xiaomi Smart LED Bulb (White and Color)" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Color color "Color" (G_light) {channel="miio:basic:light:color"}
+Number color_mode "Color Mode" (G_light) {channel="miio:basic:light:color_mode"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number flow_speed "Flow Speed" (G_light) {channel="miio:basic:light:flow_speed"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+String wall_switch_th "Wall Switch Mode 3" (G_light) {channel="miio:basic:light:wall_switch_th"}
+```
+
+### Xiaomi Smart LED Bulb (White and Color) (xiaomi.light.bulbtw) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Xiaomi Smart LED Bulb (White and Color)" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Color color "Color" (G_light) {channel="miio:basic:light:color"}
+Number color_mode "Color Mode" (G_light) {channel="miio:basic:light:color_mode"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number flow_speed "Flow Speed" (G_light) {channel="miio:basic:light:flow_speed"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+```
+
+### Mijia Ceiling Light D20 (xiaomi.light.ceil01) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Mijia Ceiling Light D20" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch flex_switch "Flex Switch" (G_light) {channel="miio:basic:light:flex_switch"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+String wall_switch_th "Wall Switch Mode 3" (G_light) {channel="miio:basic:light:wall_switch_th"}
+Switch radar_auto "Auto Light On/Off" (G_light) {channel="miio:basic:light:radar_auto"}
+String effect_time "Auto Light On/Off Time Period" (G_light) {channel="miio:basic:light:effect_time"}
+Number ambient_light_range "Ambient Light Range" (G_light) {channel="miio:basic:light:ambient_light_range"}
+Number occupancy_status "Occupancy Status" (G_light) {channel="miio:basic:light:occupancy_status"}
+Number:Time no_one_determine_time "No Presence Turn-off Delay" (G_light) {channel="miio:basic:light:no_one_determine_time"}
+Number detection_sensitivity "Detection Sensitivity" (G_light) {channel="miio:basic:light:detection_sensitivity"}
+```
+
+### Mijia Ceiling Light D30 (xiaomi.light.ceil02) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Mijia Ceiling Light D30" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch flex_switch "Flex Switch" (G_light) {channel="miio:basic:light:flex_switch"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+String wall_switch_th "Wall Switch Mode 3" (G_light) {channel="miio:basic:light:wall_switch_th"}
+```
+
+### Mijia Ceiling Light D40 (xiaomi.light.ceil03) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Mijia Ceiling Light D40" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch flex_switch "Flex Switch" (G_light) {channel="miio:basic:light:flex_switch"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+String wall_switch_th "Wall Switch Mode 3" (G_light) {channel="miio:basic:light:wall_switch_th"}
+```
+
+### Xiaomi Smart Ceiling Light D20 (xiaomi.light.d20) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Xiaomi Smart Ceiling Light D20" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+String wall_switch_th "Wall Switch Mode 3" (G_light) {channel="miio:basic:light:wall_switch_th"}
+Switch radar_auto "Auto Light On/Off" (G_light) {channel="miio:basic:light:radar_auto"}
+String effect_time "Auto Light On/Off Time Period" (G_light) {channel="miio:basic:light:effect_time"}
+Number occupancy_status "Occupancy Status" (G_light) {channel="miio:basic:light:occupancy_status"}
+Number:Time no_one_determine_time "No Presence Turn-off Delay" (G_light) {channel="miio:basic:light:no_one_determine_time"}
+Number detection_sensitivity "Detection Sensitivity" (G_light) {channel="miio:basic:light:detection_sensitivity"}
+```
+
+### Xiaomi Smart Ceiling Light D30 (xiaomi.light.d30) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Xiaomi Smart Ceiling Light D30" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+String wall_switch_th "Wall Switch Mode 3" (G_light) {channel="miio:basic:light:wall_switch_th"}
+```
+
+### Xiaomi Smart Ceiling Light D40 (xiaomi.light.d40) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Xiaomi Smart Ceiling Light D40" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch night_light_switch "Smart Night Light" (G_light) {channel="miio:basic:light:night_light_switch"}
+String enable_time_period "Smart Night Light Time Period" (G_light) {channel="miio:basic:light:enable_time_period"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch wall_switch_en "Wall Switch Modes" (G_light) {channel="miio:basic:light:wall_switch_en"}
+String wall_switch_first "Wall Switch Mode 1" (G_light) {channel="miio:basic:light:wall_switch_first"}
+String wall_switch_sec "Wall Switch Mode 2" (G_light) {channel="miio:basic:light:wall_switch_sec"}
+String wall_switch_th "Wall Switch Mode 3" (G_light) {channel="miio:basic:light:wall_switch_th"}
+```
+
+### Mijia LED Desk Lamp 2 (xiaomi.light.lamp31) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Mijia LED Desk Lamp 2" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch focus_mode "Focus Mode" (G_light) {channel="miio:basic:light:focus_mode"}
+Number:Time focus_time "Focus Time" (G_light) {channel="miio:basic:light:focus_time"}
+Number:Time rest_time "Focus Rest Time" (G_light) {channel="miio:basic:light:rest_time"}
+Number focus_cycles "Focus Cycles" (G_light) {channel="miio:basic:light:focus_cycles"}
+```
+
+### Xiaomi LED Desk Lamp 2 (xiaomi.light.lamp32) item file lines
+
+note: Autogenerated example. Replace the id (light) in the channel with your own. Replace `basic` with `generic` in the Thing UID depending on how your Thing was discovered.
+
+```java
+Group G_light "Xiaomi LED Desk Lamp 2" <status>
+Switch on "Power" (G_light) {channel="miio:basic:light:on"}
+Dimmer brightness "Brightness" (G_light) {channel="miio:basic:light:brightness"}
+Number:Temperature color_temperature "Color Temperature" (G_light) {channel="miio:basic:light:color_temperature"}
+Number mode "Mode" (G_light) {channel="miio:basic:light:mode"}
+Number default_power_on_state "Power-On State" (G_light) {channel="miio:basic:light:default_power_on_state"}
+Number:Time light_on_gradient_time "Brightening Time" (G_light) {channel="miio:basic:light:light_on_gradient_time"}
+Number:Time light_off_gradient_time "Dimming Time" (G_light) {channel="miio:basic:light:light_off_gradient_time"}
+Switch delay "Delayed Turn-off" (G_light) {channel="miio:basic:light:delay"}
+Number:Time delay_time "Delayed Turn-off Time" (G_light) {channel="miio:basic:light:delay_time"}
+Number:Time delay_remain_time "Delayed Turn-off Remaining Time" (G_light) {channel="miio:basic:light:delay_remain_time"}
+Switch focus_mode "Focus Mode" (G_light) {channel="miio:basic:light:focus_mode"}
+Number:Time focus_time "Focus Time" (G_light) {channel="miio:basic:light:focus_time"}
+Number:Time rest_time "Focus Rest Time" (G_light) {channel="miio:basic:light:rest_time"}
+Number focus_cycles "Focus Cycles" (G_light) {channel="miio:basic:light:focus_cycles"}
 ```
 
 ### Mijia Smart Pet Fountain 2 (xiaomi.pet_waterer.70m2) item file lines

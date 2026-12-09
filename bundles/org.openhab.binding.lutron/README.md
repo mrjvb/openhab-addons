@@ -167,6 +167,7 @@ It defaults to 5.
 Note that the handler will wait up to 30 seconds for a heartbeat response before attempting to reconnect.
 The optional advanced parameter `reconnect` can be used to set the connection retry interval, in minutes.
 It also defaults to 5.
+After detecting a dropped connection, the binding attempts to reconnect immediately and uses this interval between subsequent attempts.
 The optional advanced parameter `delay` can be used to set a delay (in milliseconds) between transmission of LEAP commands to the bridge device.
 It should not normally need to be changed.
 
@@ -288,7 +289,7 @@ Buttons programmed for hold or double-tap in the Lutron software additionally fi
 Because a hold-programmed button reports a hold instead of a release, a `RELEASED` event is fired immediately after `LONG_PRESSED` so that trigger profiles do not get stuck in the pressed state.
 This lets you trigger rules directly on button events without needing an intermediate Item (see the example below).
 
-If you prefer to drive an Item from a button, link the button channel to an Item using one of the built-in trigger [profiles](https://www.openhab.org/docs/configuration/items.html#profiles), for example `system:rawbutton-toggle-switch` to toggle a Switch on each press, or `system:rawbutton-on-off-switch` to follow the button's pressed/released state.
+If you prefer to drive an Item from a button, link the button channel to an Item using one of the built-in trigger [profiles](/docs/configuration/items.html#profiles), for example `system:rawbutton-toggle-switch` to toggle a Switch on each press, or `system:rawbutton-on-off-switch` to follow the button's pressed/released state.
 
 For the LED channels you can monitor ON and OFF state changes and send ON and OFF commands to drive the indicator LEDs.
 Note, however, that version 11.6 or higher of the RadioRA 2 software may be required in order to drive keypad LED states, and then this may only be done on unbound buttons.
