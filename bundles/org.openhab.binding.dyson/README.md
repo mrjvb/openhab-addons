@@ -1,20 +1,34 @@
 # Dyson Binding
 
-This binding integrates Dyson Wi-Fi connected devices: air purifiers, fans, Hot+Cool heaters, humidifiers and robot vacuums.
-It is modelled after the [hass-dyson](https://github.com/cmgrayb/hass-dyson) Home Assistant integration.
+This binding integrates Dyson Wi-Fi connected devices: air purifiers, fans, Hot+Cool heaters, humidifiers and robot vacuums. Bluetooth devices (Lightcycle lamps, BLE floor cleaners) are not supported.
 
-Devices are discovered through a MyDyson cloud account.
-They are controlled over MQTT, either directly on the local network or through the Dyson cloud (AWS IoT), with optional fallback between the two.
+The authentication API is based on [libdyson-rest](https://github.com/cmgrayb/libdyson-rest). The Dyson devices act as MQTT brokers and the meaning of the MQTT topics and messages were derived by monitoring MQTT messages.
+
+Devices can be discovered through a MyDyson cloud account or manually added as local-fan / local-robot things. In this case the hostname, local password, MQTT Prefix need to be filled out. The *device capabilities* (see table) are worked out by the binding based on the messages.
+
+| Capability                       | Effect                                                                                                               |
+|----------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| `AdvanceOscillationDay1`         | Oscillation range 0-350°, presets 45/90/180/350 and Custom, oscillation angle channels                               |
+| `AdvanceOscillationDay0`         | Older fixed oscillation window of 142-212°, presets Off/15/40/70 (ignored when `AdvanceOscillationDay1` is also set) |
+| `Humidifier`                     | Adds the Breeze oscillation preset and the humidifier and water tank fault channels                                  |
+| `ExtendedAQ`                     | Air quality sensor and filter fault channels (`aqs`, `fltr`, `hflr`)                                                 |
+| `Heating`                        | Temperature fault channel (`temp`)                                                                                   |
+| `VOC`                            | Air quality sensor fault channel (`aqs`)                                                                             |
+| `Formaldehyde`                   | Carbon filter and air quality sensor fault channels (`cflr`, `aqs`)                                                  |
+| `Mapping` and `DirectedCleaning` | Robot vacuums only: identifies a 360 Vis Nav (power mode options)                                                    |
+| `Heat`                           | Robot vacuums only: identifies a 360 Heurist (power mode options)                                                    |
+
+Devices are controlled over MQTT, either directly on the local network or through the Dyson cloud (AWS IoT), with optional fallback between the two.
 
 ## Supported Things
 
-| Thing type | Description                                                                                                 |
-|------------|-------------------------------------------------------------------------------------------------------------|
-| `account`  | Bridge for a MyDyson account. Used for discovery, credentials, cloud connections and firmware information.  |
-| `fan`      | Dyson environment cleaners: Pure Cool / Purifier, Hot+Cool, Humidify+Cool, Big+Quiet, Link models, etc.     |
-| `robot`    | Dyson robot vacuums: 360 Eye, 360 Heurist, 360 Vis Nav and similar.                                         |
-
-Bluetooth-only devices (lamps, cordless vacuums) are not supported.
+| Thing type    | Description                                                                                                 |
+|---------------|-------------------------------------------------------------------------------------------------------------|
+| `account`     | Bridge for a MyDyson account. Used for discovery, credentials, cloud connections and firmware information.  |
+| `fan`         | Dyson environment cleaners: Pure Cool / Purifier, Hot+Cool, Humidify+Cool, Big+Quiet, Link models, etc.     |
+| `robot`       | Dyson robot vacuums: 360 Eye, 360 Heurist, 360 Vis Nav and similar.                                         |
+| `local-fan`   | A `fan` connected only over the local network, without an `account` bridge.                                 |
+| `local-robot` | A `robot` connected only over the local network, without an `account` bridge.                               |
 
 ## Discovery
 
@@ -53,12 +67,17 @@ The token is reused after restarts. If Dyson ever rejects it, a new code is requ
 | `hostname`                  | text    | Host name or IP address for local connections. Defaults to `<serialNumber>.local` (mDNS)            | N/A                  | no       |
 | `refreshInterval`           | integer | Seconds between state requests                                                                      | 30                   | no       |
 | `removeUnsupportedChannels` | boolean | Remove channels of features the device does not report                                              | true                 | no       |
-| `localPassword`             | text    | Local MQTT password (manual setup only)                                                             | N/A                  | no       |
+| `localPassword`             | text    | Wi-Fi password from the device sticker (manual setup only)                                          | N/A                  | no       |
 | `mqttPrefix`                | text    | MQTT root topic / product type, e.g. `438M` (manual setup only)                                     | N/A                  | no       |
 | `capabilities`              | text    | Comma separated capabilities, e.g. `AdvanceOscillationDay1,Scheduling,ExtendedAQ` (manual setup only) | N/A                | no       |
 
 With an account bridge, `localPassword`, `mqttPrefix` and `capabilities` are retrieved from the cloud.
-Without a bridge (e.g. on an isolated network), configure them manually and use `connectionType` `LOCAL`.
+Without a bridge (e.g. on an isolated network), use the `local-fan` and `local-robot` thing types instead.
+They have the same channels and configuration, except `connectionType`, as they always connect locally.
+For them, `localPassword` and `mqttPrefix` are required.
+The sticker on the device (or in its manual) shows the Wi-Fi network name `DYSON-<serial number>-<product type>` and its password.
+Use the serial number for `serialNumber`, the product type (e.g. `438K`) for `mqttPrefix` and the Wi-Fi password for `localPassword`.
+The binding derives the password of the MQTT broker on the device from it.
 
 Connection types:
 
@@ -175,7 +194,7 @@ Bridge dyson:account:home "Dyson Account" [ email="me@example.com", password="se
 }
 
 // Without cloud account (sticker / manual setup)
-Thing dyson:fan:bedroom "Bedroom Fan" [ serialNumber="AB1-EU-CDE1234F", connectionType="LOCAL", hostname="192.168.1.51", localPassword="xxxxxxxx", mqttPrefix="438M", capabilities="AdvanceOscillationDay1,Scheduling,ExtendedAQ" ]
+Thing dyson:local-fan:bedroom "Bedroom Fan" [ serialNumber="AB1-EU-CDE1234F", hostname="192.168.1.51", localPassword="xxxxxxxx", mqttPrefix="438M", capabilities="AdvanceOscillationDay1,Scheduling,ExtendedAQ" ]
 ```
 
 ### Item Configuration

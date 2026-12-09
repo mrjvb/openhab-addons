@@ -33,6 +33,7 @@ import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.paho.client.mqttv3.MqttException;
 import org.openhab.binding.dyson.internal.DysonStateDescriptionProvider;
 import org.openhab.binding.dyson.internal.api.DysonApiException;
+import org.openhab.binding.dyson.internal.api.DysonCredentialDecoder;
 import org.openhab.binding.dyson.internal.api.dto.DysonIotCredentials;
 import org.openhab.binding.dyson.internal.api.dto.DysonManifestDevice;
 import org.openhab.binding.dyson.internal.api.dto.DysonPendingRelease;
@@ -88,7 +89,7 @@ public abstract class DysonBaseDeviceHandler extends BaseThingHandler implements
 
     private final Object connectionLock = new Object();
     private @Nullable String localPassword;
-    private @Nullable DysonMqttConnection connection;
+    private volatile @Nullable DysonMqttConnection connection;
     private @Nullable ScheduledFuture<?> heartbeatJob;
     private @Nullable ScheduledFuture<?> reconnectJob;
     private @Nullable ScheduledFuture<?> pruneJob;
@@ -178,7 +179,8 @@ public abstract class DysonBaseDeviceHandler extends BaseThingHandler implements
         }
         mqttPrefix = prefix;
 
-        String password = config.localPassword;
+        String password = config.localPassword.isBlank() ? ""
+                : DysonCredentialDecoder.toLocalBrokerPassword(config.localPassword);
         if (password.isBlank() && account != null) {
             password = account.getLocalPassword(config.serialNumber);
         }

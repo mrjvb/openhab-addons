@@ -10,7 +10,9 @@
 		</parameter-group>
 		<parameter-group name="manual">
 			<label>Manual Setup</label>
-			<description>Only needed without a Dyson account bridge (e.g. from the sticker on the device).</description>
+			<description>Overrides the values retrieved from the Dyson cloud. Use the local thing types for devices without
+				an
+				account bridge.</description>
 			<advanced>true</advanced>
 		</parameter-group>
 
@@ -53,8 +55,9 @@
 		<parameter name="localPassword" type="text" groupName="manual">
 			<context>password</context>
 			<label>Local Password</label>
-			<description>Password of the MQTT broker on the device (Wi-Fi password from the sticker). Retrieved from the cloud
-				when an account bridge is used.</description>
+			<description>Wi-Fi password from the sticker on the device, or the hashed password of its MQTT broker. Retrieved
+				from
+				the cloud when an account bridge is used.</description>
 		</parameter>
 		<parameter name="mqttPrefix" type="text" groupName="manual">
 			<label>MQTT Prefix</label>
@@ -66,6 +69,52 @@
 			<label>Capabilities</label>
 			<description>Comma separated device capabilities, e.g. AdvanceOscillationDay1,Scheduling,ExtendedAQ,Heating,
 				Humidifier. Retrieved from the cloud when an account bridge is used.</description>
+		</parameter>
+	</config-description>
+
+	<config-description uri="thing-type:dyson:local-device">
+		<parameter-group name="connection">
+			<label>Connection</label>
+		</parameter-group>
+		<parameter name="serialNumber" type="text" required="true" groupName="connection">
+			<label>Serial Number</label>
+			<description>Serial number of the device, e.g. VS6-EU-HJA1234A.</description>
+		</parameter>
+		<parameter name="hostname" type="text" groupName="connection">
+			<context>network-address</context>
+			<label>Host Name</label>
+			<description>Host name or IP address of the device. Defaults to &lt;serial number&gt;.local (mDNS). A fixed IP
+				address is
+				recommended.</description>
+		</parameter>
+		<parameter name="refreshInterval" type="integer" min="10" unit="s" groupName="connection">
+			<label>Refresh Interval</label>
+			<description>Interval in seconds at which the current state is requested from the device.</description>
+			<default>30</default>
+			<advanced>true</advanced>
+		</parameter>
+		<parameter name="removeUnsupportedChannels" type="boolean" groupName="connection">
+			<label>Remove Unsupported Channels</label>
+			<description>Removes the channels of features that the device does not report, shortly after the first
+				connection.
+				Re-create the thing to restore them.</description>
+			<default>true</default>
+			<advanced>true</advanced>
+		</parameter>
+		<parameter name="localPassword" type="text" required="true" groupName="connection">
+			<context>password</context>
+			<label>Local Password</label>
+			<description>Wi-Fi password from the sticker on the device, or the hashed password of its MQTT broker.</description>
+		</parameter>
+		<parameter name="mqttPrefix" type="text" required="true" groupName="connection">
+			<label>MQTT Prefix</label>
+			<description>Root MQTT topic of the device: the product type at the end of the Wi-Fi network name on the sticker
+				(DYSON-&lt;serial number&gt;-&lt;product type&gt;), e.g. 438K or 527.</description>
+		</parameter>
+		<parameter name="capabilities" type="text" groupName="connection">
+			<label>Capabilities</label>
+			<description>Comma separated device capabilities, e.g. AdvanceOscillationDay1,Scheduling,ExtendedAQ,Heating,
+				Humidifier.</description>
 		</parameter>
 	</config-description>
 

@@ -76,6 +76,18 @@ public class DysonProtocolTest {
     }
 
     @Test
+    public void localBrokerPasswordFromStickerPassword() {
+        assertEquals("o6jIG8l8JWABDXOJvIiqyXShBODiOBIgxuCExNzNHS0X1PhtsxwqhR3IDmaB10czxV3NA92W9gYs3aEqKRrmzg==",
+                DysonCredentialDecoder.toLocalBrokerPassword(" abcdefgh "));
+    }
+
+    @Test
+    public void localBrokerPasswordKeepsHash() {
+        String hash = "o6jIG8l8JWABDXOJvIiqyXShBODiOBIgxuCExNzNHS0X1PhtsxwqhR3IDmaB10czxV3NA92W9gYs3aEqKRrmzg==";
+        assertEquals(hash, DysonCredentialDecoder.toLocalBrokerPassword(hash));
+    }
+
+    @Test
     public void decryptInvalidCredentials() {
         assertThrows(DysonApiException.class, () -> DysonCredentialDecoder.decryptLocalCredentials("bm90LWFlcw=="));
         assertThrows(DysonApiException.class, () -> DysonCredentialDecoder.decryptLocalCredentials(""));

@@ -15,6 +15,8 @@ package org.openhab.binding.dyson.internal.api;
 import java.io.StringReader;
 import java.nio.charset.StandardCharsets;
 import java.security.GeneralSecurityException;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
 import java.util.Base64;
 
 import javax.crypto.Cipher;
@@ -40,6 +42,9 @@ import com.google.gson.stream.JsonReader;
  */
 @NonNullByDefault
 public final class DysonCredentialDecoder {
+
+    private static final int SHA512_LENGTH = 64;
+    private static final int SHA512_BASE64_LENGTH = 88;
 
     private DysonCredentialDecoder() {
     }
@@ -67,6 +72,35 @@ public final class DysonCredentialDecoder {
             throw new DysonApiException("Decrypted credentials do not contain a password");
         } catch (GeneralSecurityException | IllegalArgumentException | JsonParseException | IllegalStateException e) {
             throw new DysonApiException("Failed to decrypt local credentials: " + e.getMessage(), e);
+        }
+    }
+
+    /**
+     * Returns the password of the MQTT broker on the device for a manually configured password. The broker expects
+     * the Base64 encoded SHA-512 hash of the Wi-Fi password printed on the device sticker. A value that already is such
+     * a hash, as provided by the Dyson cloud, is returned unchanged.
+     */
+    public static String toLocalBrokerPassword(String password) {
+        String trimmed = password.trim();
+        if (isBrokerPasswordHash(trimmed)) {
+            return trimmed;
+        }
+        try {
+            byte[] digest = MessageDigest.getInstance("SHA-512").digest(trimmed.getBytes(StandardCharsets.UTF_8));
+            return Base64.getEncoder().encodeToString(digest);
+        } catch (NoSuchAlgorithmException e) {
+            throw new IllegalStateException("SHA-512 not available", e);
+        }
+    }
+
+    private static boolean isBrokerPasswordHash(String value) {
+        if (value.length() != SHA512_BASE64_LENGTH || !value.endsWith("==")) {
+            return false;
+        }
+        try {
+            return Base64.getDecoder().decode(value).length == SHA512_LENGTH;
+        } catch (IllegalArgumentException e) {
+            return false;
         }
     }
 
