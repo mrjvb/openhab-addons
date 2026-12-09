@@ -1,10 +1,24 @@
 # Dyson Binding
 
-This binding integrates Dyson Wi-Fi connected devices: air purifiers, fans, Hot+Cool heaters, humidifiers and robot vacuums.
-It is modelled after the [hass-dyson](https://github.com/cmgrayb/hass-dyson) Home Assistant integration.
+This binding integrates Dyson Wi-Fi connected devices: air purifiers, fans, Hot+Cool heaters, humidifiers and robot vacuums. Bluetooth devices (Lightcycle lamps, BLE floor cleaners) are not supported.
 
-Devices are discovered through a MyDyson cloud account.
-They are controlled over MQTT, either directly on the local network or through the Dyson cloud (AWS IoT), with optional fallback between the two.
+The authentication API is based on [libdyson-rest](https://github.com/cmgrayb/libdyson-rest). The Dyson devices act as MQTT brokers and the meaning of the MQTT topics and messages were derived by monitoring MQTT messages.
+
+Devices can be discovered through a MyDyson cloud account or manually added as local-fan / local-robot things. In this case the hostname, local password, MQTT Prefix need to be filled out. The *device capabilities* (see table) are worked out by the binding based on the messages.
+
+| Capability                       | Effect                                                                                                               |
+|----------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| `AdvanceOscillationDay1`         | Oscillation range 0-350°, presets 45/90/180/350 and Custom, oscillation angle channels                               |
+| `AdvanceOscillationDay0`         | Older fixed oscillation window of 142-212°, presets Off/15/40/70 (ignored when `AdvanceOscillationDay1` is also set) |
+| `Humidifier`                     | Adds the Breeze oscillation preset and the humidifier and water tank fault channels                                  |
+| `ExtendedAQ`                     | Air quality sensor and filter fault channels (`aqs`, `fltr`, `hflr`)                                                 |
+| `Heating`                        | Temperature fault channel (`temp`)                                                                                   |
+| `VOC`                            | Air quality sensor fault channel (`aqs`)                                                                             |
+| `Formaldehyde`                   | Carbon filter and air quality sensor fault channels (`cflr`, `aqs`)                                                  |
+| `Mapping` and `DirectedCleaning` | Robot vacuums only: identifies a 360 Vis Nav (power mode options)                                                    |
+| `Heat`                           | Robot vacuums only: identifies a 360 Heurist (power mode options)                                                    |
+
+Devices are controlled over MQTT, either directly on the local network or through the Dyson cloud (AWS IoT), with optional fallback between the two.
 
 ## Supported Things
 
@@ -15,8 +29,6 @@ They are controlled over MQTT, either directly on the local network or through t
 | `robot`       | Dyson robot vacuums: 360 Eye, 360 Heurist, 360 Vis Nav and similar.                                         |
 | `local-fan`   | A `fan` connected only over the local network, without an `account` bridge.                                 |
 | `local-robot` | A `robot` connected only over the local network, without an `account` bridge.                               |
-
-Bluetooth-only devices (lamps, cordless vacuums) are not supported.
 
 ## Discovery
 
