@@ -20,6 +20,7 @@ import java.util.UUID;
 import org.eclipse.jdt.annotation.NonNullByDefault;
 import org.eclipse.jdt.annotation.Nullable;
 import org.eclipse.paho.client.mqttv3.IMqttDeliveryToken;
+import org.eclipse.paho.client.mqttv3.IMqttToken;
 import org.eclipse.paho.client.mqttv3.MqttAsyncClient;
 import org.eclipse.paho.client.mqttv3.MqttCallbackExtended;
 import org.eclipse.paho.client.mqttv3.MqttConnectOptions;
@@ -57,6 +58,7 @@ public class DysonMqttConnection implements MqttCallbackExtended {
     private static final int CONNECT_TIMEOUT_SECONDS = 10;
     private static final int KEEP_ALIVE_SECONDS = 60;
     private static final long OPERATION_TIMEOUT_MS = 10000;
+    private static final int SUBSCRIPTION_REFUSED = 0x80;
 
     private final Logger logger = LoggerFactory.getLogger(DysonMqttConnection.class);
     private final Type type;
@@ -96,8 +98,12 @@ public class DysonMqttConnection implements MqttCallbackExtended {
         String topicBase = mqttPrefix + "/" + serialNumber;
         // A fresh random client id avoids the device rejecting a reconnect while a stale session is still active
         String clientId = UUID.randomUUID().toString().replace("-", "").substring(0, 23);
+        // Subscribe to the exact status topics like other Dyson clients do: the broker on the device does not deliver
+        // messages for a wildcard subscription. Robot vacuums publish everything on a single status topic.
+        List<String> topics = useMqtt31 ? List.of(topicBase + "/status")
+                : List.of(topicBase + "/status/current", topicBase + "/status/faults");
         return new DysonMqttConnection(Type.LOCAL, host, "tcp://" + host + ":" + LOCAL_PORT, clientId, options,
-                topicBase, List.of(topicBase + "/status/#"), listener);
+                topicBase, topics, listener);
     }
 
     /**
@@ -165,7 +171,7 @@ public class DysonMqttConnection implements MqttCallbackExtended {
         try {
             newClient.connect(options).waitForCompletion(OPERATION_TIMEOUT_MS + CONNECT_TIMEOUT_SECONDS * 1000L);
             for (String topic : subscriptions) {
-                newClient.subscribe(topic, 0).waitForCompletion(OPERATION_TIMEOUT_MS);
+                subscribe(newClient, topic, topic.equals(subscriptions.get(0)));
             }
         } catch (MqttException e) {
             closeQuietly(newClient);
@@ -173,6 +179,22 @@ public class DysonMqttConnection implements MqttCallbackExtended {
             throw e;
         }
         logger.debug("Connected to Dyson MQTT broker {} and subscribed to {}", serverUri, subscriptions);
+    }
+
+    /**
+     * Subscribes to a topic. The asynchronous client does not report a subscription that the broker refused, so the
+     * granted QoS is checked. Only a refused subscription to the main status topic fails the connection.
+     */
+    private void subscribe(MqttAsyncClient mqttClient, String topic, boolean required) throws MqttException {
+        IMqttToken token = mqttClient.subscribe(topic, 0);
+        token.waitForCompletion(OPERATION_TIMEOUT_MS);
+        int[] grantedQos = token.getGrantedQos();
+        if (grantedQos.length > 0 && grantedQos[0] == SUBSCRIPTION_REFUSED) {
+            if (required) {
+                throw new MqttException(MqttException.REASON_CODE_SUBSCRIBE_FAILED);
+            }
+            logger.debug("Dyson MQTT broker {} refused the subscription to {}", serverUri, topic);
+        }
     }
 
     public void publish(String payload) throws MqttException {

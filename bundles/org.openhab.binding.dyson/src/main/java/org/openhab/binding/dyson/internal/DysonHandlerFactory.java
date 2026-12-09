@@ -61,9 +61,9 @@ public class DysonHandlerFactory extends BaseThingHandlerFactory {
 
         if (THING_TYPE_ACCOUNT.equals(thingTypeUID)) {
             return new DysonAccountHandler((Bridge) thing, httpClientFactory.getCommonHttpClient());
-        } else if (THING_TYPE_FAN.equals(thingTypeUID)) {
+        } else if (THING_TYPE_FAN.equals(thingTypeUID) || THING_TYPE_LOCAL_FAN.equals(thingTypeUID)) {
             return new DysonFanHandler(thing, stateDescriptionProvider);
-        } else if (THING_TYPE_ROBOT.equals(thingTypeUID)) {
+        } else if (THING_TYPE_ROBOT.equals(thingTypeUID) || THING_TYPE_LOCAL_ROBOT.equals(thingTypeUID)) {
             return new DysonRobotHandler(thing, stateDescriptionProvider);
         }
 

@@ -33,10 +33,12 @@ public class DysonBindingConstants {
     public static final ThingTypeUID THING_TYPE_ACCOUNT = new ThingTypeUID(BINDING_ID, "account");
     public static final ThingTypeUID THING_TYPE_FAN = new ThingTypeUID(BINDING_ID, "fan");
     public static final ThingTypeUID THING_TYPE_ROBOT = new ThingTypeUID(BINDING_ID, "robot");
+    public static final ThingTypeUID THING_TYPE_LOCAL_FAN = new ThingTypeUID(BINDING_ID, "local-fan");
+    public static final ThingTypeUID THING_TYPE_LOCAL_ROBOT = new ThingTypeUID(BINDING_ID, "local-robot");
 
     public static final Set<ThingTypeUID> DEVICE_THING_TYPES = Set.of(THING_TYPE_FAN, THING_TYPE_ROBOT);
     public static final Set<ThingTypeUID> SUPPORTED_THING_TYPES = Set.of(THING_TYPE_ACCOUNT, THING_TYPE_FAN,
-            THING_TYPE_ROBOT);
+            THING_TYPE_ROBOT, THING_TYPE_LOCAL_FAN, THING_TYPE_LOCAL_ROBOT);
 
     // Dyson device categories (as reported by the cloud manifest)
     public static final String CATEGORY_EC = "ec";
