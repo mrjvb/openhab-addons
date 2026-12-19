@@ -14,9 +14,13 @@ package org.openhab.binding.icloud.internal;
 
 import java.io.IOException;
 import java.security.NoSuchAlgorithmException;
+import java.time.Instant;
+import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
 
@@ -46,7 +50,13 @@ public class ICloudService {
 
     private final Logger logger = LoggerFactory.getLogger(ICloudService.class);
 
-    private static final String AUTH_ENDPOINT = "https://idmsa.apple.com/appleauth/auth";
+    private static final String AUTH_ORIGIN = "https://idmsa.apple.com";
+
+    private static final String AUTH_ENDPOINT = AUTH_ORIGIN + "/appleauth/auth";
+
+    // Browser identity for all requests; Apple rejects the default Java user agent. Refresh it once Apple rejects it.
+    private static final String USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+            + "(KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36";
 
     private static final String HOME_ENDPOINT = "https://www.icloud.com";
 
@@ -80,7 +90,8 @@ public class ICloudService {
         this.clientId = "auth-" + UUID.randomUUID().toString().toLowerCase();
 
         this.session = new ICloudSession(stateStorage);
-        this.session.setDefaultHeaders(Pair.of("Origin", HOME_ENDPOINT), Pair.of("Referer", HOME_ENDPOINT + "/"));
+        this.session.setDefaultHeaders(Pair.of("Origin", HOME_ENDPOINT), Pair.of("Referer", HOME_ENDPOINT + "/"),
+                Pair.of("User-Agent", USER_AGENT));
     }
 
     /**
@@ -377,7 +388,23 @@ public class ICloudService {
                 Pair.of("X-Apple-OAuth-Redirect-URI", HOME_ENDPOINT),
                 Pair.of("X-Apple-OAuth-Require-Grant-Code", "true"),
                 Pair.of("X-Apple-OAuth-Response-Mode", "web_message"), Pair.of("X-Apple-OAuth-Response-Type", "code"),
-                Pair.of("X-Apple-OAuth-State", this.clientId), Pair.of("X-Apple-Widget-Key", ICLOUD_CLIENT_ID)));
+                Pair.of("X-Apple-OAuth-State", this.clientId), Pair.of("X-Apple-Widget-Key", ICLOUD_CLIENT_ID),
+                // Apple's sign-in server answers 503 (or 400) unless the request looks like its sign-in widget
+                Pair.of("X-Apple-Frame-Id", this.clientId), Pair.of("X-Apple-I-FD-Client-Info", getClientInfo()),
+                Pair.of("X-Requested-With", "XMLHttpRequest"), Pair.of("Origin", AUTH_ORIGIN),
+                Pair.of("Referer", AUTH_ORIGIN + "/")));
+    }
+
+    private static String getClientInfo() {
+        int offsetSeconds = ZoneId.systemDefault().getRules().getOffset(Instant.now()).getTotalSeconds();
+        int minutes = Math.abs(offsetSeconds) / 60;
+        Map<String, String> info = new LinkedHashMap<>();
+        info.put("U", USER_AGENT);
+        info.put("L", "en-US");
+        info.put("Z", String.format(Locale.ROOT, "GMT%s%02d:%02d", offsetSeconds < 0 ? "-" : "+", minutes / 60,
+                minutes % 60));
+        info.put("V", "1.1");
+        return String.valueOf(JsonUtils.toJson(info));
     }
 
     private Map<String, Object> validateToken() throws IOException, InterruptedException, ICloudApiResponseException {
